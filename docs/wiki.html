@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Opening wiki…</title>
+<style>
+  body {
+    margin: 0;
+    background: #fff;
+    color: #000;
+    font-family: ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace;
+    padding: 32px 16px;
+    text-align: center;
+  }
+  a { color: #000; }
+</style>
+</head>
+<body>
+<p id="msg">Opening wiki…</p>
+
+<script>
+const WIKIS = {
+  vanilla: "https://terraria.wiki.gg",
+  fallback: "https://terrariamods.wiki.gg",
+  infernum: "https://infernummod.wiki.gg",
+  fargo: "https://fargosmods.wiki.gg",
+  CalamityMod: "https://calamitymod.wiki.gg",
+  InfernumMode: "https://infernummod.wiki.gg",
+  ThoriumMod: "https://thoriummod.wiki.gg",
+  Fargowiltas: "https://fargosmods.wiki.gg",
+  FargowiltasSouls: "https://fargosmods.wiki.gg",
+  FargowiltasCrossmod: "https://fargosmods.wiki.gg",
+};
+
+function searchLink(key, mode, name) {
+  const mod = key.split("/")[0];
+  const vanilla = mod === "Terraria";
+  let wiki;
+  if (mode === "infernum" && (vanilla || mod === "CalamityMod")) wiki = WIKIS.infernum;
+  else if (mode === "eternity" && vanilla) wiki = WIKIS.fargo;
+  else if (vanilla) wiki = WIKIS.vanilla;
+  else wiki = WIKIS[mod] || WIKIS.fallback;
+  return wiki + "/wiki/Special:Search?go=Go&search=" + encodeURIComponent(name || key.split("/")[1] || "");
+}
+
+function go(url) {
+  document.getElementById("msg").innerHTML = 'Opening wiki… <a href="' + url.replace(/"/g, "%22") + '">click here</a> if nothing happens.';
+  location.replace(url);
+}
+
+async function run() {
+  const [key = "", mode = "default", rawName = ""] = location.hash.slice(1).split("|");
+  let name = "";
+  try { name = decodeURIComponent(rawName); } catch { name = rawName; }
+
+  if (!key.includes("/")) {
+    document.getElementById("msg").textContent = "No boss in this link.";
+    return;
+  }
+
+  try {
+    const response = await fetch("wiki-links.json", { cache: "no-cache" });
+    const links = await response.json();
+    const entry = links[key];
+    const url = entry && entry[mode];
+    if (typeof url === "string" && url.startsWith("https://")) {
+      go(url);
+      return;
+    }
+  } catch {
+  }
+
+  go(searchLink(key, mode, name));
+}
+
+run();
+</script>
+</body>
+</html>
