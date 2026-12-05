@@ -121,8 +121,9 @@ function render(d) {
 
   const slots = ["Head", "Body", "Legs"];
   const armorRows = slots.map((s, i) => s.padEnd(5) + " " + (d.armor[i] && d.armor[i] !== "-" ? d.armor[i] : "—"));
-  const half = Math.floor((W + 2 - 2) / 2);
-  lines.push(...sideBySide(box("ARMOR", armorRows, half), box("ACCESSORIES", d.acc.length ? d.acc : ["—"], half)));
+  lines.push(...box("ARMOR", armorRows, W + 2));
+  add("");
+  lines.push(...box("ACCESSORIES", d.acc.length ? d.acc : ["—"], W + 2));
   add("");
 
   const shown = d.items;
@@ -142,6 +143,35 @@ function render(d) {
   return lines.map(l => (l.cls ? `<span class="${l.cls}">${esc(l.raw)}</span>` : esc(l.raw))).join("\n");
 }
 
+// view mods (only the big boys because of the stupid discord limit)
+function parseMods(text) {
+  const data = { total: 0, names: [] };
+  for (const line of text.split("\n")) {
+    if (line.startsWith("n:")) data.total = parseInt(line.slice(2), 10) || 0;
+    else if (line.startsWith("l:") && line.length > 2) data.names = line.slice(2).split("|");
+  }
+  return data;
+}
+
+function renderMods(d) {
+  const lines = [];
+  const add = raw => lines.push({ raw, cls: null });
+
+  add("╔" + "═".repeat(W) + "╗");
+  add("║" + center("MODS", W) + "║");
+  add("║" + center(d.total + " enabled", W) + "║");
+  add("╚" + "═".repeat(W) + "╝");
+  add("");
+  lines.push(...box("MOD LIST", d.names.length ? d.names : ["—"], W + 2));
+
+  const missing = d.total - d.names.length;
+  if (missing > 0) {
+    add("");
+    add(`  + ${missing} more mod${missing === 1 ? "" : "s"} (Discord limits how much fits in the link)`);
+  }
+  return lines.map(l => esc(l.raw)).join("\n");
+}
+
 async function show() {
   const out = document.getElementById("out");
   const fragment = location.hash.slice(1);
@@ -150,7 +180,8 @@ async function show() {
     return;
   }
   try {
-    out.innerHTML = render(parse(await decodePayload(fragment)));
+    const text = await decodePayload(fragment);
+    out.innerHTML = text.startsWith("mods1") ? renderMods(parseMods(text)) : render(parse(text));
   } catch (e) {
     out.textContent = "This loadout link is damaged or from an incompatible version.";
   }
