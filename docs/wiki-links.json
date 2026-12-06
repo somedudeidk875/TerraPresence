@@ -1,80 +1,803 @@
 {
   "Terraria/KingSlime": {
-    "default": "https://terraria.wiki.gg/wiki/King_Slime"
+    "default": "https://terraria.wiki.gg/wiki/King_Slime",
+    "infernum": "https://infernummod.wiki.gg/wiki/King_Slime",
+    "eternity": "https://fargosmods.wiki.gg/wiki/King_Slime_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/King_Slime"
   },
   "Terraria/EyeofCthulhu": {
-    "default": "https://terraria.wiki.gg/wiki/Eye_of_Cthulhu"
+    "default": "https://terraria.wiki.gg/wiki/Eye_of_Cthulhu",
+    "infernum": "https://infernummod.wiki.gg/wiki/Eye_of_Cthulhu",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Eye_of_Cthulhu_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Eye_of_Cthulhu"
   },
   "Terraria/EaterofWorldsHead": {
-    "default": "https://terraria.wiki.gg/wiki/Eater_of_Worlds"
+    "default": "https://terraria.wiki.gg/wiki/Eater_of_Worlds",
+    "infernum": "https://infernummod.wiki.gg/wiki/Eater_of_Worlds",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Eater_of_Worlds_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Eater_of_Worlds"
   },
   "Terraria/EaterofWorldsBody": {
-    "default": "https://terraria.wiki.gg/wiki/Eater_of_Worlds"
+    "default": "https://terraria.wiki.gg/wiki/Eater_of_Worlds",
+    "infernum": "https://infernummod.wiki.gg/wiki/Eater_of_Worlds",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Eater_of_Worlds_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Eater_of_Worlds"
   },
   "Terraria/EaterofWorldsTail": {
-    "default": "https://terraria.wiki.gg/wiki/Eater_of_Worlds"
+    "default": "https://terraria.wiki.gg/wiki/Eater_of_Worlds",
+    "infernum": "https://infernummod.wiki.gg/wiki/Eater_of_Worlds",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Eater_of_Worlds_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Eater_of_Worlds"
   },
   "Terraria/BrainofCthulhu": {
-    "default": "https://terraria.wiki.gg/wiki/Brain_of_Cthulhu"
+    "default": "https://terraria.wiki.gg/wiki/Brain_of_Cthulhu",
+    "infernum": "https://infernummod.wiki.gg/wiki/Brain_of_Cthulhu",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Brain_of_Cthulhu_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Brain_of_Cthulhu"
   },
   "Terraria/QueenBee": {
-    "default": "https://terraria.wiki.gg/wiki/Queen_Bee"
+    "default": "https://terraria.wiki.gg/wiki/Queen_Bee",
+    "infernum": "https://infernummod.wiki.gg/wiki/Queen_Bee",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Queen_Bee_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Queen_Bee"
   },
   "Terraria/SkeletronHead": {
-    "default": "https://terraria.wiki.gg/wiki/Skeletron"
+    "default": "https://terraria.wiki.gg/wiki/Skeletron",
+    "infernum": "https://infernummod.wiki.gg/wiki/Skeletron",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Skeletron_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Skeletron"
   },
   "Terraria/Deerclops": {
-    "default": "https://terraria.wiki.gg/wiki/Deerclops"
+    "default": "https://terraria.wiki.gg/wiki/Deerclops",
+    "infernum": "https://infernummod.wiki.gg/wiki/Deerclops",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Deerclops_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Deerclops"
   },
   "Terraria/WallofFlesh": {
-    "default": "https://terraria.wiki.gg/wiki/Wall_of_Flesh"
+    "default": "https://terraria.wiki.gg/wiki/Wall_of_Flesh",
+    "infernum": "https://infernummod.wiki.gg/wiki/Wall_of_Flesh",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Wall_of_Flesh_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Wall_of_Flesh"
   },
   "Terraria/QueenSlimeBoss": {
-    "default": "https://terraria.wiki.gg/wiki/Queen_Slime"
+    "default": "https://terraria.wiki.gg/wiki/Queen_Slime",
+    "infernum": "https://infernummod.wiki.gg/wiki/Queen_Slime",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Queen_Slime_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Queen_Slime"
   },
   "Terraria/Retinazer": {
-    "default": "https://terraria.wiki.gg/wiki/The_Twins"
+    "default": "https://terraria.wiki.gg/wiki/The_Twins",
+    "infernum": "https://infernummod.wiki.gg/wiki/The_Twins",
+    "eternity": "https://fargosmods.wiki.gg/wiki/The_Twins_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/The_Twins"
   },
   "Terraria/Spazmatism": {
-    "default": "https://terraria.wiki.gg/wiki/The_Twins"
+    "default": "https://terraria.wiki.gg/wiki/The_Twins",
+    "infernum": "https://infernummod.wiki.gg/wiki/The_Twins",
+    "eternity": "https://fargosmods.wiki.gg/wiki/The_Twins_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/The_Twins"
   },
   "Terraria/TheDestroyer": {
-    "default": "https://terraria.wiki.gg/wiki/The_Destroyer"
+    "default": "https://terraria.wiki.gg/wiki/The_Destroyer",
+    "infernum": "https://infernummod.wiki.gg/wiki/The_Destroyer",
+    "eternity": "https://fargosmods.wiki.gg/wiki/The_Destroyer_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/The_Destroyer"
   },
   "Terraria/TheDestroyerBody": {
-    "default": "https://terraria.wiki.gg/wiki/The_Destroyer"
+    "default": "https://terraria.wiki.gg/wiki/The_Destroyer",
+    "infernum": "https://infernummod.wiki.gg/wiki/The_Destroyer",
+    "eternity": "https://fargosmods.wiki.gg/wiki/The_Destroyer_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/The_Destroyer"
   },
   "Terraria/TheDestroyerTail": {
-    "default": "https://terraria.wiki.gg/wiki/The_Destroyer"
+    "default": "https://terraria.wiki.gg/wiki/The_Destroyer",
+    "infernum": "https://infernummod.wiki.gg/wiki/The_Destroyer",
+    "eternity": "https://fargosmods.wiki.gg/wiki/The_Destroyer_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/The_Destroyer"
   },
   "Terraria/SkeletronPrime": {
-    "default": "https://terraria.wiki.gg/wiki/Skeletron_Prime"
+    "default": "https://terraria.wiki.gg/wiki/Skeletron_Prime",
+    "infernum": "https://infernummod.wiki.gg/wiki/Skeletron_Prime",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Skeletron_Prime_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Skeletron_Prime"
   },
   "Terraria/Plantera": {
-    "default": "https://terraria.wiki.gg/wiki/Plantera"
+    "default": "https://terraria.wiki.gg/wiki/Plantera",
+    "infernum": "https://infernummod.wiki.gg/wiki/Plantera",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Plantera_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Plantera"
   },
   "Terraria/Golem": {
-    "default": "https://terraria.wiki.gg/wiki/Golem"
+    "default": "https://terraria.wiki.gg/wiki/Golem",
+    "infernum": "https://infernummod.wiki.gg/wiki/Golem",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Golem_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Golem"
   },
   "Terraria/GolemHead": {
-    "default": "https://terraria.wiki.gg/wiki/Golem"
+    "default": "https://terraria.wiki.gg/wiki/Golem",
+    "infernum": "https://infernummod.wiki.gg/wiki/Golem",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Golem_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Golem"
   },
   "Terraria/DukeFishron": {
-    "default": "https://terraria.wiki.gg/wiki/Duke_Fishron"
+    "default": "https://terraria.wiki.gg/wiki/Duke_Fishron",
+    "infernum": "https://infernummod.wiki.gg/wiki/Duke_Fishron",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Duke_Fishron_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Duke_Fishron"
   },
   "Terraria/HallowBoss": {
-    "default": "https://terraria.wiki.gg/wiki/Empress_of_Light"
+    "default": "https://terraria.wiki.gg/wiki/Empress_of_Light",
+    "infernum": "https://infernummod.wiki.gg/wiki/Empress_of_Light",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Empress_of_Light_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Empress_of_Light"
   },
   "Terraria/CultistBoss": {
-    "default": "https://terraria.wiki.gg/wiki/Lunatic_Cultist"
+    "default": "https://terraria.wiki.gg/wiki/Lunatic_Cultist",
+    "infernum": "https://infernummod.wiki.gg/wiki/Lunatic_Cultist",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Lunatic_Cultist_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Lunatic_Cultist"
   },
   "Terraria/MoonLordCore": {
-    "default": "https://terraria.wiki.gg/wiki/Moon_Lord"
+    "default": "https://terraria.wiki.gg/wiki/Moon_Lord",
+    "infernum": "https://infernummod.wiki.gg/wiki/Moon_Lord",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Moon_Lord_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Moon_Lord"
   },
   "Terraria/MoonLordHead": {
-    "default": "https://terraria.wiki.gg/wiki/Moon_Lord"
+    "default": "https://terraria.wiki.gg/wiki/Moon_Lord",
+    "infernum": "https://infernummod.wiki.gg/wiki/Moon_Lord",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Moon_Lord_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Moon_Lord"
   },
   "Terraria/MoonLordHand": {
-    "default": "https://terraria.wiki.gg/wiki/Moon_Lord"
+    "default": "https://terraria.wiki.gg/wiki/Moon_Lord",
+    "infernum": "https://infernummod.wiki.gg/wiki/Moon_Lord",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Moon_Lord_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Moon_Lord"
+  },
+  "Terraria/MartianSaucerCore": {
+    "default": "https://terraria.wiki.gg/wiki/Martian_Saucer"
+  },
+  "Terraria/TorchGod": {
+    "default": "https://terraria.wiki.gg/wiki/The_Torch_God"
+  },
+  "Terraria/DD2Betsy": {
+    "default": "https://terraria.wiki.gg/wiki/Betsy",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Betsy_(Eternity_Mode)"
+  },
+  "Terraria/DungeonGuardian": {
+    "default": "https://terraria.wiki.gg/wiki/Dungeon_Guardian",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Dungeon_Guardian_(Eternity_Mode)"
+  },
+  "Terraria/BloodNautilus": {
+    "default": "https://terraria.wiki.gg/wiki/Dreadnautilus",
+    "infernum": "https://infernummod.wiki.gg/wiki/Dreadnautilus"
+  },
+  "CalamityMod/BrainIllusion": {
+    "default": "https://terraria.wiki.gg/wiki/Brain_of_Cthulhu",
+    "infernum": "https://infernummod.wiki.gg/wiki/Brain_of_Cthulhu",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Brain_of_Cthulhu_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Brain_of_Cthulhu"
+  },
+  "CalamityMod/FalseBrain": {
+    "default": "https://terraria.wiki.gg/wiki/Brain_of_Cthulhu",
+    "infernum": "https://infernummod.wiki.gg/wiki/Brain_of_Cthulhu",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Brain_of_Cthulhu_(Eternity_Mode)",
+    "calamity": "https://calamitymod.wiki.gg/wiki/Brain_of_Cthulhu"
+  },
+  "CalamityMod/DesertScourgeHead": {
+    "default": "https://calamitymod.wiki.gg/wiki/Desert_Scourge",
+    "infernum": "https://infernummod.wiki.gg/wiki/Desert_Scourge",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Desert_Scourge_(Eternity_Mode)"
+  },
+  "CalamityMod/DesertScourgeBody": {
+    "default": "https://calamitymod.wiki.gg/wiki/Desert_Scourge",
+    "infernum": "https://infernummod.wiki.gg/wiki/Desert_Scourge",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Desert_Scourge_(Eternity_Mode)"
+  },
+  "CalamityMod/DesertScourgeTail": {
+    "default": "https://calamitymod.wiki.gg/wiki/Desert_Scourge",
+    "infernum": "https://infernummod.wiki.gg/wiki/Desert_Scourge",
+    "eternity": "https://fargosmods.wiki.gg/wiki/Desert_Scourge_(Eternity_Mode)"
+  },
+  "CalamityMod/Crabulon": {
+    "default": "https://calamitymod.wiki.gg/wiki/Crabulon",
+    "infernum": "https://infernummod.wiki.gg/wiki/Crabulon"
+  },
+  "CalamityMod/HiveMind": {
+    "default": "https://calamitymod.wiki.gg/wiki/The_Hive_Mind",
+    "infernum": "https://infernummod.wiki.gg/wiki/The_Hive_Mind"
+  },
+  "CalamityMod/PerforatorHive": {
+    "default": "https://calamitymod.wiki.gg/wiki/The_Perforators",
+    "infernum": "https://infernummod.wiki.gg/wiki/The_Perforators"
+  },
+  "CalamityMod/SlimeGodCore": {
+    "default": "https://calamitymod.wiki.gg/wiki/The_Slime_God",
+    "infernum": "https://infernummod.wiki.gg/wiki/The_Slime_God"
+  },
+  "CalamityMod/EbonianPaladin": {
+    "default": "https://calamitymod.wiki.gg/wiki/The_Slime_God",
+    "infernum": "https://infernummod.wiki.gg/wiki/The_Slime_God"
+  },
+  "CalamityMod/CrimulanPaladin": {
+    "default": "https://calamitymod.wiki.gg/wiki/The_Slime_God",
+    "infernum": "https://infernummod.wiki.gg/wiki/The_Slime_God"
+  },
+  "CalamityMod/Cryogen": {
+    "default": "https://calamitymod.wiki.gg/wiki/Cryogen",
+    "infernum": "https://infernummod.wiki.gg/wiki/Cryogen"
+  },
+  "CalamityMod/AquaticScourgeHead": {
+    "default": "https://calamitymod.wiki.gg/wiki/Aquatic_Scourge",
+    "infernum": "https://infernummod.wiki.gg/wiki/Aquatic_Scourge"
+  },
+  "CalamityMod/AquaticScourgeBody": {
+    "default": "https://calamitymod.wiki.gg/wiki/Aquatic_Scourge",
+    "infernum": "https://infernummod.wiki.gg/wiki/Aquatic_Scourge"
+  },
+  "CalamityMod/AquaticScourgeBodyAlt": {
+    "default": "https://calamitymod.wiki.gg/wiki/Aquatic_Scourge",
+    "infernum": "https://infernummod.wiki.gg/wiki/Aquatic_Scourge"
+  },
+  "CalamityMod/AquaticScourgeTail": {
+    "default": "https://calamitymod.wiki.gg/wiki/Aquatic_Scourge",
+    "infernum": "https://infernummod.wiki.gg/wiki/Aquatic_Scourge"
+  },
+  "CalamityMod/BrimstoneElemental": {
+    "default": "https://calamitymod.wiki.gg/wiki/Brimstone_Elemental",
+    "infernum": "https://infernummod.wiki.gg/wiki/Brimstone_Elemental"
+  },
+  "CalamityMod/CalamitasClone": {
+    "default": "https://calamitymod.wiki.gg/wiki/Calamitas_Clone",
+    "infernum": "https://infernummod.wiki.gg/wiki/The_Forgotten_Shadow_of_Calamitas"
+  },
+  "CalamityMod/Leviathan": {
+    "default": "https://calamitymod.wiki.gg/wiki/Leviathan_and_Anahita",
+    "infernum": "https://infernummod.wiki.gg/wiki/Leviathan_and_Anahita"
+  },
+  "CalamityMod/Anahita": {
+    "default": "https://calamitymod.wiki.gg/wiki/Leviathan_and_Anahita",
+    "infernum": "https://infernummod.wiki.gg/wiki/Leviathan_and_Anahita"
+  },
+  "CalamityMod/AstrumAureus": {
+    "default": "https://calamitymod.wiki.gg/wiki/Astrum_Aureus",
+    "infernum": "https://infernummod.wiki.gg/wiki/Astrum_Aureus"
+  },
+  "CalamityMod/PlaguebringerGoliath": {
+    "default": "https://calamitymod.wiki.gg/wiki/The_Plaguebringer_Goliath",
+    "infernum": "https://infernummod.wiki.gg/wiki/The_Plaguebringer_Goliath"
+  },
+  "CalamityMod/RavagerBody": {
+    "default": "https://calamitymod.wiki.gg/wiki/Ravager",
+    "infernum": "https://infernummod.wiki.gg/wiki/Ravager"
+  },
+  "CalamityMod/RavagerClawLeft": {
+    "default": "https://calamitymod.wiki.gg/wiki/Ravager",
+    "infernum": "https://infernummod.wiki.gg/wiki/Ravager"
+  },
+  "CalamityMod/RavagerClawRight": {
+    "default": "https://calamitymod.wiki.gg/wiki/Ravager",
+    "infernum": "https://infernummod.wiki.gg/wiki/Ravager"
+  },
+  "CalamityMod/RavagerHead": {
+    "default": "https://calamitymod.wiki.gg/wiki/Ravager",
+    "infernum": "https://infernummod.wiki.gg/wiki/Ravager"
+  },
+  "CalamityMod/RavagerLegLeft": {
+    "default": "https://calamitymod.wiki.gg/wiki/Ravager",
+    "infernum": "https://infernummod.wiki.gg/wiki/Ravager"
+  },
+  "CalamityMod/RavagerLegRight": {
+    "default": "https://calamitymod.wiki.gg/wiki/Ravager",
+    "infernum": "https://infernummod.wiki.gg/wiki/Ravager"
+  },
+  "CalamityMod/AstrumDeusHead": {
+    "default": "https://calamitymod.wiki.gg/wiki/Astrum_Deus",
+    "infernum": "https://infernummod.wiki.gg/wiki/Astrum_Deus"
+  },
+  "CalamityMod/AstrumDeusBody": {
+    "default": "https://calamitymod.wiki.gg/wiki/Astrum_Deus",
+    "infernum": "https://infernummod.wiki.gg/wiki/Astrum_Deus"
+  },
+  "CalamityMod/AstrumDeusTail": {
+    "default": "https://calamitymod.wiki.gg/wiki/Astrum_Deus",
+    "infernum": "https://infernummod.wiki.gg/wiki/Astrum_Deus"
+  },
+  "CalamityMod/ProfanedGuardianCommander": {
+    "default": "https://calamitymod.wiki.gg/wiki/Profaned_Guardians",
+    "infernum": "https://infernummod.wiki.gg/wiki/Profaned_Guardians"
+  },
+  "CalamityMod/Dragonfolly": {
+    "default": "https://calamitymod.wiki.gg/wiki/Dragonfolly",
+    "infernum": "https://infernummod.wiki.gg/wiki/Dragonfolly"
+  },
+  "CalamityMod/Providence": {
+    "default": "https://calamitymod.wiki.gg/wiki/Providence,_the_Profaned_Goddess",
+    "infernum": "https://infernummod.wiki.gg/wiki/Providence,_the_Profaned_Goddess"
+  },
+  "CalamityMod/CeaselessVoid": {
+    "default": "https://calamitymod.wiki.gg/wiki/Ceaseless_Void",
+    "infernum": "https://infernummod.wiki.gg/wiki/Ceaseless_Void"
+  },
+  "CalamityMod/DarkEnergy": {
+    "default": "https://calamitymod.wiki.gg/wiki/Ceaseless_Void",
+    "infernum": "https://infernummod.wiki.gg/wiki/Ceaseless_Void"
+  },
+  "CalamityMod/StormWeaverHead": {
+    "default": "https://calamitymod.wiki.gg/wiki/Storm_Weaver",
+    "infernum": "https://infernummod.wiki.gg/wiki/Storm_Weaver"
+  },
+  "CalamityMod/StormWeaverBody": {
+    "default": "https://calamitymod.wiki.gg/wiki/Storm_Weaver",
+    "infernum": "https://infernummod.wiki.gg/wiki/Storm_Weaver"
+  },
+  "CalamityMod/StormWeaverTail": {
+    "default": "https://calamitymod.wiki.gg/wiki/Storm_Weaver",
+    "infernum": "https://infernummod.wiki.gg/wiki/Storm_Weaver"
+  },
+  "CalamityMod/Signus": {
+    "default": "https://calamitymod.wiki.gg/wiki/Signus",
+    "infernum": "https://infernummod.wiki.gg/wiki/Signus,_Envoy_of_the_Devourer"
+  },
+  "CalamityMod/Polterghast": {
+    "default": "https://calamitymod.wiki.gg/wiki/Polterghast",
+    "infernum": "https://infernummod.wiki.gg/wiki/Polterghast"
+  },
+  "CalamityMod/PolterPhantom": {
+    "default": "https://calamitymod.wiki.gg/wiki/Polterghast",
+    "infernum": "https://infernummod.wiki.gg/wiki/Polterghast"
+  },
+  "CalamityMod/OldDuke": {
+    "default": "https://calamitymod.wiki.gg/wiki/The_Old_Duke",
+    "infernum": "https://infernummod.wiki.gg/wiki/The_Old_Duke"
+  },
+  "CalamityMod/DevourerofGodsHead": {
+    "default": "https://calamitymod.wiki.gg/wiki/The_Devourer_of_Gods",
+    "infernum": "https://infernummod.wiki.gg/wiki/The_Devourer_of_Gods"
+  },
+  "CalamityMod/DevourerofGodsBody": {
+    "default": "https://calamitymod.wiki.gg/wiki/The_Devourer_of_Gods",
+    "infernum": "https://infernummod.wiki.gg/wiki/The_Devourer_of_Gods"
+  },
+  "CalamityMod/DevourerofGodsTail": {
+    "default": "https://calamitymod.wiki.gg/wiki/The_Devourer_of_Gods",
+    "infernum": "https://infernummod.wiki.gg/wiki/The_Devourer_of_Gods"
+  },
+  "CalamityMod/Yharon": {
+    "default": "https://calamitymod.wiki.gg/wiki/Yharon,_Dragon_of_Rebirth",
+    "infernum": "https://infernummod.wiki.gg/wiki/Yharon,_Dragon_of_Rebirth"
+  },
+  "CalamityMod/Apollo": {
+    "default": "https://calamitymod.wiki.gg/wiki/Exo_Mechs",
+    "infernum": "https://infernummod.wiki.gg/wiki/Exo_Mechs"
+  },
+  "CalamityMod/Artemis": {
+    "default": "https://calamitymod.wiki.gg/wiki/Exo_Mechs",
+    "infernum": "https://infernummod.wiki.gg/wiki/Exo_Mechs"
+  },
+  "CalamityMod/AresBody": {
+    "default": "https://calamitymod.wiki.gg/wiki/Exo_Mechs",
+    "infernum": "https://infernummod.wiki.gg/wiki/Exo_Mechs"
+  },
+  "CalamityMod/AresGaussNuke": {
+    "default": "https://calamitymod.wiki.gg/wiki/Exo_Mechs",
+    "infernum": "https://infernummod.wiki.gg/wiki/Exo_Mechs"
+  },
+  "CalamityMod/AresLaserCannon": {
+    "default": "https://calamitymod.wiki.gg/wiki/Exo_Mechs",
+    "infernum": "https://infernummod.wiki.gg/wiki/Exo_Mechs"
+  },
+  "CalamityMod/AresPlasmaFlamethrower": {
+    "default": "https://calamitymod.wiki.gg/wiki/Exo_Mechs",
+    "infernum": "https://infernummod.wiki.gg/wiki/Exo_Mechs"
+  },
+  "CalamityMod/AresTeslaCannon": {
+    "default": "https://calamitymod.wiki.gg/wiki/Exo_Mechs",
+    "infernum": "https://infernummod.wiki.gg/wiki/Exo_Mechs"
+  },
+  "CalamityMod/ThanatosHead": {
+    "default": "https://calamitymod.wiki.gg/wiki/Exo_Mechs",
+    "infernum": "https://infernummod.wiki.gg/wiki/Exo_Mechs"
+  },
+  "CalamityMod/ThanatosBody1": {
+    "default": "https://calamitymod.wiki.gg/wiki/Exo_Mechs",
+    "infernum": "https://infernummod.wiki.gg/wiki/Exo_Mechs"
+  },
+  "CalamityMod/ThanatosBody2": {
+    "default": "https://calamitymod.wiki.gg/wiki/Exo_Mechs",
+    "infernum": "https://infernummod.wiki.gg/wiki/Exo_Mechs"
+  },
+  "CalamityMod/ThanatosTail": {
+    "default": "https://calamitymod.wiki.gg/wiki/Exo_Mechs",
+    "infernum": "https://infernummod.wiki.gg/wiki/Exo_Mechs"
+  },
+  "CalamityMod/SupremeCalamitas": {
+    "default": "https://calamitymod.wiki.gg/wiki/Supreme_Witch,_Calamitas",
+    "infernum": "https://infernummod.wiki.gg/wiki/Supreme_Witch,_Calamitas"
+  },
+  "CalamityMod/PrimordialWyrmHead": {
+    "default": "https://calamitymod.wiki.gg/wiki/Primordial_Wyrm",
+    "infernum": "https://infernummod.wiki.gg/wiki/Primordial_Wyrm"
+  },
+  "CalamityMod/THELORDE": {
+    "default": "https://calamitymod.wiki.gg/wiki/THE_LORDE"
+  },
+  "InfernumMode/AresEnergyKatana": {
+    "default": "https://calamitymod.wiki.gg/wiki/Exo_Mechs",
+    "infernum": "https://infernummod.wiki.gg/wiki/Exo_Mechs"
+  },
+  "InfernumMode/BereftVassal": {
+    "default": "https://infernummod.wiki.gg/wiki/Bereft_Vassal",
+    "infernum": "https://infernummod.wiki.gg/wiki/Bereft_Vassal"
+  },
+  "FargowiltasSouls/AbomBoss": {
+    "default": "https://fargosmods.wiki.gg/wiki/Abominationn_(boss)"
+  },
+  "FargowiltasSouls/BanishedBaron": {
+    "default": "https://fargosmods.wiki.gg/wiki/Banished_Baron"
+  },
+  "FargowiltasSouls/CosmosChampion": {
+    "default": "https://fargosmods.wiki.gg/wiki/Eridanus,_Champion_of_Cosmos"
+  },
+  "FargowiltasSouls/CursedCoffin": {
+    "default": "https://fargosmods.wiki.gg/wiki/Cursed_Coffin"
+  },
+  "FargowiltasSouls/DeviBoss": {
+    "default": "https://fargosmods.wiki.gg/wiki/Deviantt_(boss)"
+  },
+  "FargowiltasSouls/EarthChampion": {
+    "default": "https://fargosmods.wiki.gg/wiki/Champion_of_Earth"
+  },
+  "FargowiltasSouls/LifeChallenger": {
+    "default": "https://fargosmods.wiki.gg/wiki/Lifelight"
+  },
+  "FargowiltasSouls/LifeChampion": {
+    "default": "https://fargosmods.wiki.gg/wiki/Champion_of_Life"
+  },
+  "FargowiltasSouls/MutantBoss": {
+    "default": "https://fargosmods.wiki.gg/wiki/Mutant_(boss)"
+  },
+  "FargowiltasSouls/NatureChampion": {
+    "default": "https://fargosmods.wiki.gg/wiki/Champion_of_Nature"
+  },
+  "FargowiltasSouls/ShadowChampion": {
+    "default": "https://fargosmods.wiki.gg/wiki/Champion_of_Death"
+  },
+  "FargowiltasSouls/SpiritChampion": {
+    "default": "https://fargosmods.wiki.gg/wiki/Champion_of_Spirit"
+  },
+  "FargowiltasSouls/TerraChampion": {
+    "default": "https://fargosmods.wiki.gg/wiki/Champion_of_Terra"
+  },
+  "FargowiltasSouls/TimberChampion": {
+    "default": "https://fargosmods.wiki.gg/wiki/Champion_of_Timber"
+  },
+  "FargowiltasSouls/TimberChampionHead": {
+    "default": "https://fargosmods.wiki.gg/wiki/Champion_of_Timber"
+  },
+  "FargowiltasSouls/WillChampion": {
+    "default": "https://fargosmods.wiki.gg/wiki/Champion_of_Will"
+  },
+  "FargowiltasSouls/TrojanSquirrel": {
+    "default": "https://fargosmods.wiki.gg/wiki/Trojan_Squirrel"
+  },
+  "FargowiltasSouls/TrojanSquirrelPart": {
+    "default": "https://fargosmods.wiki.gg/wiki/Trojan_Squirrel"
+  },
+  "ThoriumMod/TheGrandThunderBird": {
+    "default": "https://thoriummod.wiki.gg/wiki/The_Grand_Thunder_Bird",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#The_Grand_Thunder_Bird"
+  },
+  "ThoriumMod/QueenJellyfish": {
+    "default": "https://thoriummod.wiki.gg/wiki/Queen_Jellyfish",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#Queen_Jellyfish"
+  },
+  "ThoriumMod/Viscount": {
+    "default": "https://thoriummod.wiki.gg/wiki/Viscount",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#Viscount"
+  },
+  "ThoriumMod/GraniteEnergyStorm": {
+    "default": "https://thoriummod.wiki.gg/wiki/Granite_Energy_Storm"
+  },
+  "ThoriumMod/BuriedChampion": {
+    "default": "https://thoriummod.wiki.gg/wiki/Buried_Champion",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#Buried_Champion"
+  },
+  "ThoriumMod/StarScouter": {
+    "default": "https://thoriummod.wiki.gg/wiki/Star_Scouter",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#Star_Scouter"
+  },
+  "ThoriumMod/BoreanStrider": {
+    "default": "https://thoriummod.wiki.gg/wiki/Borean_Strider",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#Borean_Strider"
+  },
+  "ThoriumMod/BoreanStriderPopped": {
+    "default": "https://thoriummod.wiki.gg/wiki/Borean_Strider",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#Borean_Strider"
+  },
+  "ThoriumMod/FallenBeholder": {
+    "default": "https://thoriummod.wiki.gg/wiki/Fallen_Beholder",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#Fallen_Beholder"
+  },
+  "ThoriumMod/FallenBeholder2": {
+    "default": "https://thoriummod.wiki.gg/wiki/Fallen_Beholder",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#Fallen_Beholder"
+  },
+  "ThoriumMod/Lich": {
+    "default": "https://thoriummod.wiki.gg/wiki/Lich",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#Lich"
+  },
+  "ThoriumMod/LichHeadless": {
+    "default": "https://thoriummod.wiki.gg/wiki/Lich",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#Lich"
+  },
+  "ThoriumMod/ForgottenOne": {
+    "default": "https://thoriummod.wiki.gg/wiki/Forgotten_One",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#Forgotten_One"
+  },
+  "ThoriumMod/ForgottenOneCracked": {
+    "default": "https://thoriummod.wiki.gg/wiki/Forgotten_One",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#Forgotten_One"
+  },
+  "ThoriumMod/ForgottenOneReleased": {
+    "default": "https://thoriummod.wiki.gg/wiki/Forgotten_One",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#Forgotten_One"
+  },
+  "ThoriumMod/Aquaius": {
+    "default": "https://thoriummod.wiki.gg/wiki/The_Primordials",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#The_Primordials"
+  },
+  "ThoriumMod/SlagFury": {
+    "default": "https://thoriummod.wiki.gg/wiki/The_Primordials",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#The_Primordials"
+  },
+  "ThoriumMod/Omnicide": {
+    "default": "https://thoriummod.wiki.gg/wiki/The_Primordials",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#The_Primordials"
+  },
+  "ThoriumMod/DreamEater": {
+    "default": "https://thoriummod.wiki.gg/wiki/The_Primordials",
+    "thoriumrework": "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)#Dream_Eater"
+  },
+  "ThoriumMod/BossDummy": {
+    "default": "https://thoriummod.wiki.gg/wiki/Boss_Dummy"
+  },
+  "Redemption/Thorn": {
+    "default": "https://modofredemption.wiki.gg/wiki/Thorn,_Bane_of_the_Forest"
+  },
+  "Redemption/Erhan": {
+    "default": "https://modofredemption.wiki.gg/wiki/Erhan,_Anglonic_High_Priest"
+  },
+  "Redemption/ErhanSpirit": {
+    "default": "https://modofredemption.wiki.gg/wiki/Erhan,_Anglonic_High_Priest"
+  },
+  "Redemption/PalebatImp": {
+    "default": "https://modofredemption.wiki.gg/wiki/Erhan,_Anglonic_High_Priest"
+  },
+  "Redemption/Keeper": {
+    "default": "https://modofredemption.wiki.gg/wiki/The_Keeper"
+  },
+  "Redemption/KeeperSpirit": {
+    "default": "https://modofredemption.wiki.gg/wiki/The_Keeper"
+  },
+  "Redemption/SoI": {
+    "default": "https://modofredemption.wiki.gg/wiki/Seed_of_Infection"
+  },
+  "Redemption/KS3": {
+    "default": "https://modofredemption.wiki.gg/wiki/King_Slayer_III"
+  },
+  "Redemption/KS3_Clone": {
+    "default": "https://modofredemption.wiki.gg/wiki/King_Slayer_III"
+  },
+  "Redemption/OmegaCleaver": {
+    "default": "https://modofredemption.wiki.gg/wiki/Omega_Cleaver"
+  },
+  "Redemption/Gigapora": {
+    "default": "https://modofredemption.wiki.gg/wiki/Omega_Gigapora"
+  },
+  "Redemption/Gigapora_BodySegment": {
+    "default": "https://modofredemption.wiki.gg/wiki/Omega_Gigapora"
+  },
+  "Redemption/OO": {
+    "default": "https://modofredemption.wiki.gg/wiki/Omega_Obliterator"
+  },
+  "Redemption/PZ": {
+    "default": "https://modofredemption.wiki.gg/wiki/Patient_Zero"
+  },
+  "Redemption/PZ_Kari": {
+    "default": "https://modofredemption.wiki.gg/wiki/Patient_Zero"
+  },
+  "Redemption/Ukko": {
+    "default": "https://modofredemption.wiki.gg/wiki/Ancient_Deity_Duo"
+  },
+  "Redemption/Akka": {
+    "default": "https://modofredemption.wiki.gg/wiki/Ancient_Deity_Duo"
+  },
+  "Redemption/Nebuleus": {
+    "default": "https://modofredemption.wiki.gg/wiki/Nebuleus,_Angel_of_the_Cosmos"
+  },
+  "Redemption/Nebuleus2": {
+    "default": "https://modofredemption.wiki.gg/wiki/Nebuleus,_Angel_of_the_Cosmos"
+  },
+  "Redemption/Nebuleus_Clone": {
+    "default": "https://modofredemption.wiki.gg/wiki/Nebuleus,_Angel_of_the_Cosmos"
+  },
+  "Redemption/Nebuleus2_Clone": {
+    "default": "https://modofredemption.wiki.gg/wiki/Nebuleus,_Angel_of_the_Cosmos"
+  },
+  "Redemption/Basan": {
+    "default": "https://modofredemption.wiki.gg/wiki/Basan"
+  },
+  "Redemption/Cockatrice": {
+    "default": "https://modofredemption.wiki.gg/wiki/Cockatrice"
+  },
+  "Redemption/IrradiatedBehemoth": {
+    "default": "https://modofredemption.wiki.gg/wiki/Irradiated_Behemoth"
+  },
+  "Redemption/Blisterface": {
+    "default": "https://modofredemption.wiki.gg/wiki/Blisterface"
+  },
+  "Redemption/JanitorBot": {
+    "default": "https://modofredemption.wiki.gg/wiki/The_Janitor"
+  },
+  "Redemption/MACEProject": {
+    "default": "https://modofredemption.wiki.gg/wiki/MACE_Project"
+  },
+  "Redemption/Stage3Scientist": {
+    "default": "https://modofredemption.wiki.gg/wiki/Stage_3_Infected_Scientist"
+  },
+  "Redemption/ProtectorVolt": {
+    "default": "https://modofredemption.wiki.gg/wiki/Protector_Volt"
+  },
+  "Redemption/Calavia": {
+    "default": "https://modofredemption.wiki.gg/wiki/Calavia,_Warrior_of_the_Iron_Realm"
+  },
+  "Redemption/EaglecrestGolem": {
+    "default": "https://modofredemption.wiki.gg/wiki/Eaglecrest_Golem"
+  },
+  "Redemption/EaglecrestGolem2": {
+    "default": "https://modofredemption.wiki.gg/wiki/Eaglecrest_Golem"
+  },
+  "Redemption/FowlEmperor": {
+    "default": "https://modofredemption.wiki.gg/wiki/Fowl_Emperor"
+  },
+  "Redemption/SkullDigger": {
+    "default": "https://modofredemption.wiki.gg/wiki/Skull_Digger"
+  },
+  "SOTS/PharaohsCurse": {
+    "default": "https://terrariamods.wiki.gg/wiki/Secrets_Of_The_Shadows/Pharaoh's_Curse"
+  },
+  "SOTS/Excavator": {
+    "default": "https://terrariamods.wiki.gg/wiki/Secrets_Of_The_Shadows/The_Excavator"
+  },
+  "SOTS/Glowmoth": {
+    "default": "https://terrariamods.wiki.gg/wiki/Secrets_Of_The_Shadows/Glowmoth"
+  },
+  "SOTS/Lux": {
+    "default": "https://terrariamods.wiki.gg/wiki/Secrets_Of_The_Shadows/Lux"
+  },
+  "SOTS/NewPolaris": {
+    "default": "https://terrariamods.wiki.gg/wiki/Secrets_Of_The_Shadows/Polaris"
+  },
+  "SOTS/Polaris": {
+    "default": "https://terrariamods.wiki.gg/wiki/Secrets_Of_The_Shadows/Polaris"
+  },
+  "SOTS/PutridPinkyPhase2": {
+    "default": "https://terrariamods.wiki.gg/wiki/Secrets_Of_The_Shadows/Putrid_Pinky"
+  },
+  "SOTS/SubspaceSerpentHead": {
+    "default": "https://terrariamods.wiki.gg/wiki/Secrets_Of_The_Shadows/Subspace_Serpent"
+  },
+  "SOTS/TheAdvisorHead": {
+    "default": "https://terrariamods.wiki.gg/wiki/Secrets_Of_The_Shadows/The_Advisor"
+  },
+  "Consolaria/Lepus": {
+    "default": "https://terrariamods.wiki.gg/wiki/Consolaria/Lepus"
+  },
+  "Consolaria/Ocram": {
+    "default": "https://terrariamods.wiki.gg/wiki/Consolaria/Ocram"
+  },
+  "Consolaria/TurkortheUngrateful": {
+    "default": "https://terrariamods.wiki.gg/wiki/Consolaria/Turkor_the_Ungrateful"
+  },
+  "CatalystMod/Astrageldon": {
+    "default": "https://terrariamods.wiki.gg/wiki/Catalyst/Astrageldon"
+  },
+  "CalamityHunt/Goozma": {
+    "default": "https://terrariamods.wiki.gg/wiki/Hunt_of_the_Old_God/Goozma"
+  },
+  "NoxusBoss/AvatarOfEmptiness": {
+    "default": "https://terrariamods.wiki.gg/wiki/Wrath_of_the_Gods/Avatar_of_Emptiness"
+  },
+  "NoxusBoss/AvatarRift": {
+    "default": "https://terrariamods.wiki.gg/wiki/Wrath_of_the_Gods/Avatar_of_Emptiness"
+  },
+  "NoxusBoss/MarsBody": {
+    "default": "https://terrariamods.wiki.gg/wiki/Wrath_of_the_Gods/XG-07_Mars"
+  },
+  "NoxusBoss/NamelessDeityBoss": {
+    "default": "https://terrariamods.wiki.gg/wiki/Wrath_of_the_Gods/Nameless_Deity_of_Light"
+  },
+  "ContinentOfJourney/BigDipper": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Big_Dipper"
+  },
+  "ContinentOfJourney/Diver": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Diver"
+  },
+  "ContinentOfJourney/GoblinChariot": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Goblin_Chariot"
+  },
+  "ContinentOfJourney/MarquisMoonsquid": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Marquis_Moonsquid"
+  },
+  "ContinentOfJourney/PriestessRod": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Priestess_Rod"
+  },
+  "ContinentOfJourney/PuppetOpera": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Puppet_Opera"
+  },
+  "ContinentOfJourney/ScarabBelief": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Scarab_Belief"
+  },
+  "ContinentOfJourney/SlimeGod": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Slime_God"
+  },
+  "ContinentOfJourney/TheLifebringerHead": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/The_Lifebringer"
+  },
+  "ContinentOfJourney/TheLifebringerBody": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/The_Lifebringer"
+  },
+  "ContinentOfJourney/TheLifebringerTail": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/The_Lifebringer"
+  },
+  "ContinentOfJourney/TheMaterealizer": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/The_Materealizer"
+  },
+  "ContinentOfJourney/TheMotherbrain": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/The_Motherbrain"
+  },
+  "ContinentOfJourney/TheOverwatcher": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/The_Overwatcher"
+  },
+  "ContinentOfJourney/TheSon": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/The_Son"
+  },
+  "ContinentOfJourney/WallofShadow": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Wall_of_Shadow"
+  },
+  "ContinentOfJourney/WorldsEndEverlastingFallingWhale": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/World's_End_Everlasting_Falling_Whale"
+  },
+  "ContinentOfJourney/Trial_Cave": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Ordeals"
+  },
+  "ContinentOfJourney/Trial_Corruption": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Ordeals"
+  },
+  "ContinentOfJourney/Trial_Crimson": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Ordeals"
+  },
+  "ContinentOfJourney/Trial_Desert": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Ordeals"
+  },
+  "ContinentOfJourney/Trial_Forest": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Ordeals"
+  },
+  "ContinentOfJourney/Trial_Hallow": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Ordeals"
+  },
+  "ContinentOfJourney/Trial_Jungle": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Ordeals"
+  },
+  "ContinentOfJourney/Trial_Pure": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Ordeals"
+  },
+  "ContinentOfJourney/Trial_Snow": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Ordeals"
+  },
+  "ContinentOfJourney/Trial_Underworld": {
+    "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Ordeals"
   }
 }

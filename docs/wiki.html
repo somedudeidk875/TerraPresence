@@ -32,14 +32,19 @@ const WIKIS = {
   Fargowiltas: "https://fargosmods.wiki.gg",
   FargowiltasSouls: "https://fargosmods.wiki.gg",
   FargowiltasCrossmod: "https://fargosmods.wiki.gg",
+  Redemption: "https://modofredemption.wiki.gg",
 };
 
-function searchLink(key, mode, name) {
+const THORIUM_REWORK = "https://terrariamods.wiki.gg/wiki/Thorium_Crossmod/Boss_Reworks_(Thorium_Bosses_Rework)";
+
+function searchLink(key, modes, name) {
   const mod = key.split("/")[0];
   const vanilla = mod === "Terraria";
+  if (modes.includes("thoriumrework") && mod === "ThoriumMod") return THORIUM_REWORK;
   let wiki;
-  if (mode === "infernum" && (vanilla || mod === "CalamityMod")) wiki = WIKIS.infernum;
-  else if (mode === "eternity" && vanilla) wiki = WIKIS.fargo;
+  if (modes.includes("infernum") && (vanilla || mod === "CalamityMod")) wiki = WIKIS.infernum;
+  else if (modes.includes("eternity") && vanilla) wiki = WIKIS.fargo;
+  else if (modes.includes("calamity") && vanilla) wiki = WIKIS.CalamityMod;
   else if (vanilla) wiki = WIKIS.vanilla;
   else wiki = WIKIS[mod] || WIKIS.fallback;
   return wiki + "/wiki/Special:Search?go=Go&search=" + encodeURIComponent(name || key.split("/")[1] || "");
@@ -51,7 +56,8 @@ function go(url) {
 }
 
 async function run() {
-  const [key = "", mode = "default", rawName = ""] = location.hash.slice(1).split("|");
+  const [key = "", modeList = "default", rawName = ""] = location.hash.slice(1).split("|");
+  const modes = modeList.split(",");
   let name = "";
   try { name = decodeURIComponent(rawName); } catch { name = rawName; }
 
@@ -64,15 +70,19 @@ async function run() {
     const response = await fetch("wiki-links.json", { cache: "no-cache" });
     const links = await response.json();
     const entry = links[key];
-    const url = entry && entry[mode];
-    if (typeof url === "string" && url.startsWith("https://")) {
-      go(url);
-      return;
+    if (entry) {
+      for (const mode of [...modes, "default"]) {
+        const url = entry[mode];
+        if (typeof url === "string" && url.startsWith("https://")) {
+          go(url);
+          return;
+        }
+      }
     }
   } catch {
   }
 
-  go(searchLink(key, mode, name));
+  go(searchLink(key, modes, name));
 }
 
 run();
