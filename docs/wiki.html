@@ -56,7 +56,7 @@ function go(url) {
 }
 
 async function run() {
-  const [key = "", modeList = "default", rawName = ""] = location.hash.slice(1).split("|");
+  const [key = "", modeList = "default", rawName = ""] = location.hash.slice(1).replace(/%7C/gi, "|").split("|");
   const modes = modeList.split(",");
   let name = "";
   try { name = decodeURIComponent(rawName); } catch { name = rawName; }
