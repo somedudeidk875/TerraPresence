@@ -241,7 +241,7 @@ function writeShowAll(value) {
 
 async function renderBosses(boss, container) {
   if (!boss) {
-    container.innerHTML = '<p class="note">No boss progress in this link. The player needs Boss Checklist enabled.</p>';
+    container.innerHTML = '<p class="note">No boss progress in this link since the player needs Boss Checklist enabled. (dev is too lazy to track this themselves)</p>';
     return;
   }
 
@@ -281,7 +281,7 @@ async function renderBosses(boss, container) {
       <button type="button" id="toggleAll">${showAll ? "Bosses only" : "Show minibosses, events &amp; hidden"}</button>
     </div>
     <ol>${list}</ol>
-    ${others > 0 ? `<p class="note">+ ${others} more from mods this page doesn't know yet</p>` : ""}
+        ${others > 0 ? `<p class="note">+ ${others} more from mods this page doesn't know yet (if you want to suggest support for a mod, suggest in this mod's comments)</p>` : ""}
     <p class="note">✓ defeated · ✓* marked as complete in Boss Checklist</p>`;
 
   container.querySelector("#toggleAll").addEventListener("click", () => {
