@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Terraria Loadout</title>
+<title>Terraria Profile</title>
 <style>
   body {
     margin: 0;
@@ -21,11 +21,30 @@
     line-height: 1.35;
   }
   footer { margin-top: 16px; font-size: 12px; text-align: center; }
+  nav { display: flex; justify-content: center; gap: 8px; margin-bottom: 16px; }
+  nav:empty { display: none; }
+  nav button, #bosses button {
+    font: inherit; font-size: 14px; background: #fff; color: #000;
+    border: 1px solid #000; padding: 4px 12px; cursor: pointer;
+  }
+  nav button[aria-selected="true"] { background: #000; color: #fff; }
+  #bosses { margin: 0 auto; width: max-content; max-width: 100%; font-size: clamp(11px, 2.3vw, 15px); }
+  #bosses[hidden], pre[hidden] { display: none; }
+  #bosses .head { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 10px; }
+  #bosses ol { list-style: none; margin: 0; padding: 0; }
+  #bosses li { display: flex; align-items: center; gap: 10px; padding: 3px 0; border-bottom: 1px solid #ddd; }
+  #bosses .mark { width: 2ch; text-align: right; }
+  #bosses .icon { width: 32px; height: 32px; image-rendering: pixelated; flex: none; }
+  #bosses .noicon { width: 32px; height: 32px; flex: none; }
+  #bosses a { color: #000; }
+  #bosses .kind, #bosses .note { color: #555; }
 </style>
 </head>
 <body>
 <main>
+  <nav id="tabs"></nav>
   <pre id="out">Loading…</pre>
+  <div id="bosses" hidden></div>
   <footer>Snapshot from Discord Rich Presence. This updates when the player's status refreshes</footer>
 </main>
 
@@ -60,7 +79,104 @@ function parse(text) {
     });
     else if (key === "m") data.missing = parseInt(val, 10) || 0;
   }
+  data.boss = parseBossLines(text);
   return data;
+}
+
+function parseBossLines(text) {
+  const boss = { catalog: 0, modes: ["default"], status: "", otherBosses: 0, otherEntries: 0 };
+  let found = false;
+  for (const line of text.split("\n")) {
+    const i = line.indexOf(":");
+    if (i < 0) continue;
+    const key = line.slice(0, i), val = line.slice(i + 1);
+    if (key === "k") { boss.catalog = parseInt(val, 10) || 0; found = true; }
+    else if (key === "d") boss.modes = val ? val.split(",") : ["default"];
+    else if (key === "b") boss.status = val;
+    else if (key === "o") boss.order = expandRanges(val);
+    else if (key === "u") {
+      const [a, b] = val.split(",");
+      boss.otherBosses = parseInt(a, 10) || 0;
+      boss.otherEntries = parseInt(b, 10) || 0;
+    }
+  }
+  return found ? boss : null;
+}
+
+function expandRanges(text) {
+  const order = [];
+  for (const part of text.split(",")) {
+    if (!part) continue;
+    const [a, b] = part.split("-").map(n => parseInt(n, 10));
+    if (Number.isNaN(a)) continue;
+    const end = Number.isNaN(b) || b === undefined ? a : b;
+    for (let i = a; i <= end && order.length < 10000; i++) order.push(i);
+  }
+  return order;
+}
+
+let catalogPromise = null;
+function loadCatalog() {
+  if (!catalogPromise) catalogPromise = fetch("bosses.json", { cache: "no-cache" }).then(r => r.json());
+  return catalogPromise;
+}
+
+function readShowAll() {
+  try { return localStorage.getItem("showAll") === "1"; } catch { return false; }
+}
+function writeShowAll(value) {
+  try { localStorage.setItem("showAll", value ? "1" : "0"); } catch {}
+}
+
+async function renderBosses(boss, container) {
+  if (!boss) {
+    container.innerHTML = '<p class="note">No boss progress in this link since the player needs Boss Checklist enabled. (dev is too lazy to track this themselves)</p>';
+    return;
+  }
+
+  const catalog = await loadCatalog();
+  const showAll = readShowAll();
+  const modes = boss.modes.join(",");
+
+  const rank = new Map();
+  (boss.order || []).forEach((index, position) => { if (!rank.has(index)) rank.set(index, position); });
+  const rankOf = r => (rank.has(r.index) ? rank.get(r.index) : 100000 + r.entry.order);
+
+  const rows = catalog.entries
+    .map((entry, index) => {
+      const value = parseInt(boss.status[index] || "0", 10) || 0;
+      return { entry, index, state: value % 4, hidden: value >= 4 };
+    })
+    .filter(r => r.state > 0 && (showAll || (r.entry.kind === "boss" && !r.hidden)))
+    .sort((a, b) => rankOf(a) - rankOf(b));
+
+  const defeated = rows.filter(r => r.state === 2).length;
+  const marked = rows.filter(r => r.state === 3).length;
+  const others = showAll ? boss.otherBosses + boss.otherEntries : boss.otherBosses;
+
+  const list = rows.map(r => {
+    const mark = r.state === 2 ? "✓" : r.state === 3 ? "✓*" : "";
+    const icon = r.entry.icon
+      ? `<img class="icon" src="icons/${r.entry.icon.split("/").map(encodeURIComponent).join("/")}.png" alt="">`
+      : '<span class="noicon"></span>';
+    const link = `wiki.html#${r.entry.wiki}%7C${modes}%7C${encodeURIComponent(r.entry.name)}`;
+    const extra = [showAll && r.entry.kind !== "boss" ? r.entry.kind : "", r.hidden ? "hidden" : ""].filter(Boolean).join(", ");
+    return `<li><span class="mark">${mark}</span>${icon}<a href="${esc(link)}">${esc(r.entry.name)}</a>${extra ? ` <span class="kind">(${esc(extra)})</span>` : ""}</li>`;
+  }).join("");
+
+  container.innerHTML = `
+    <div class="head">
+      <span>${showAll ? "All entries" : "Bosses"}: ${defeated} defeated${marked ? `, ${marked} marked` : ""}, ${rows.length - defeated - marked} left</span>
+      <button type="button" id="toggleAll">${showAll ? "Bosses only" : "Show minibosses, events &amp; hidden"}</button>
+    </div>
+    <ol>${list}</ol>
+    ${others > 0 ? `<p class="note">+ ${others} more from mods this page doesn't know yet (if you want to suggest support for a mod, suggest in this mod's comments)</p>` : ""}
+    <p class="note">✓ defeated · ✓* marked as complete in Boss Checklist</p>`;
+
+  container.querySelector("#toggleAll").addEventListener("click", () => {
+    writeShowAll(!showAll);
+    renderBosses(boss, container);
+  });
 }
 
 const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -172,16 +288,46 @@ function renderMods(d) {
   return lines.map(l => esc(l.raw)).join("\n");
 }
 
+function setTabs(tabs, active, onPick) {
+  const nav = document.getElementById("tabs");
+  nav.innerHTML = tabs.length > 1
+    ? tabs.map(t => `<button type="button" role="tab" aria-selected="${t.id === active}" data-tab="${t.id}">${t.label}</button>`).join("")
+    : "";
+  nav.querySelectorAll("button").forEach(b => b.addEventListener("click", () => onPick(b.dataset.tab)));
+}
+
+function showTab(tab, data) {
+  const out = document.getElementById("out");
+  const bosses = document.getElementById("bosses");
+  const tabs = [];
+  if (data.loadout) tabs.push({ id: "loadout", label: "Loadout" });
+  if (data.boss || data.loadout) tabs.push({ id: "bosses", label: "Boss Progress" });
+  setTabs(tabs, tab, next => showTab(next, data));
+
+  out.hidden = tab !== "loadout";
+  bosses.hidden = tab !== "bosses";
+  if (tab === "loadout") out.innerHTML = render(data.loadout);
+  else renderBosses(data.boss, bosses).catch(() => { bosses.textContent = "Couldn't load the boss list."; });
+}
+
 async function show() {
   const out = document.getElementById("out");
   const fragment = location.hash.slice(1);
+  document.getElementById("tabs").innerHTML = "";
+  document.getElementById("bosses").hidden = true;
+  out.hidden = false;
   if (!fragment) {
-    out.innerHTML = esc("No loadout in this link.\n\nOpen this page from the \"View Loadout\" button\non someone's Discord profile while they play tModLoader.");
+    out.innerHTML = esc("No profile in this link.\n\nOpen this page from the \"View Profile\" button\non someone's Discord profile while they play tModLoader.");
     return;
   }
   try {
     const text = await decodePayload(fragment);
-    out.innerHTML = text.startsWith("mods1") ? renderMods(parseMods(text)) : render(parse(text));
+    if (text.startsWith("mods1")) out.innerHTML = renderMods(parseMods(text));
+    else if (text.startsWith("boss1")) showTab("bosses", { loadout: null, boss: parseBossLines(text) });
+    else {
+      const loadout = parse(text);
+      showTab("loadout", { loadout, boss: loadout.boss });
+    }
   } catch (e) {
     out.textContent = "This loadout link is damaged or from an incompatible version.";
   }

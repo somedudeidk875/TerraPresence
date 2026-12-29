@@ -1,0 +1,1355 @@
+{
+ "version": 1,
+ "entries": [
+  {
+   "key": "Redemption FowlEmperor",
+   "name": "Fowl Emperor",
+   "mod": "Redemption",
+   "kind": "miniboss",
+   "icon": "Redemption/FowlEmperor",
+   "wiki": "Redemption/FowlEmperor",
+   "order": 10
+  },
+  {
+   "key": "Redemption FowlMorning",
+   "name": "Fowl Morning",
+   "mod": "Redemption",
+   "kind": "event",
+   "icon": "Redemption/Cockatrice",
+   "wiki": "Redemption/Cockatrice",
+   "order": 20
+  },
+  {
+   "key": "Redemption Cockatrice",
+   "name": "Cockatrice",
+   "mod": "Redemption",
+   "kind": "miniboss",
+   "icon": "Redemption/Cockatrice",
+   "wiki": "Redemption/Cockatrice",
+   "order": 30
+  },
+  {
+   "key": "Redemption Basan",
+   "name": "Basan",
+   "mod": "Redemption",
+   "kind": "miniboss",
+   "icon": "Redemption/Basan",
+   "wiki": "Redemption/Basan",
+   "order": 40
+  },
+  {
+   "key": "ThoriumMod TheGrandThunderBird",
+   "name": "The Grand Thunder Bird",
+   "mod": "ThoriumMod",
+   "kind": "boss",
+   "icon": "ThoriumMod/TheGrandThunderBird",
+   "wiki": "ThoriumMod/TheGrandThunderBird",
+   "order": 50
+  },
+  {
+   "key": "Terraria KingSlime",
+   "name": "King Slime",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/KingSlime",
+   "wiki": "Terraria/KingSlime",
+   "order": 60
+  },
+  {
+   "key": "Redemption Thorn",
+   "name": "Thorn",
+   "mod": "Redemption",
+   "kind": "boss",
+   "icon": "Redemption/Thorn",
+   "wiki": "Redemption/Thorn",
+   "order": 70
+  },
+  {
+   "key": "Terraria TorchGod",
+   "name": "The Torch God",
+   "mod": "Terraria",
+   "kind": "event",
+   "icon": null,
+   "wiki": "Terraria/TorchGod",
+   "order": 80
+  },
+  {
+   "key": "CalamityMod DesertScourge",
+   "name": "Desert Scourge",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/DesertScourgeHead",
+   "wiki": "CalamityMod/DesertScourgeHead",
+   "order": 90
+  },
+  {
+   "key": "CalamityMod GiantClam",
+   "name": "Giant Clam",
+   "mod": "CalamityMod",
+   "kind": "miniboss",
+   "icon": "CalamityMod/GiantClam",
+   "wiki": "CalamityMod/GiantClam",
+   "order": 100
+  },
+  {
+   "key": "Consolaria Lepus",
+   "name": "Lepus",
+   "mod": "Consolaria",
+   "kind": "boss",
+   "icon": "Consolaria/Lepus",
+   "wiki": "Consolaria/Lepus",
+   "order": 110
+  },
+  {
+   "key": "Redemption Erhan",
+   "name": "Erhan",
+   "mod": "Redemption",
+   "kind": "boss",
+   "icon": "Redemption/Erhan",
+   "wiki": "Redemption/Erhan",
+   "order": 120
+  },
+  {
+   "key": "Redemption PalebatImp",
+   "name": "Palebat Imp",
+   "mod": "Redemption",
+   "kind": "boss",
+   "icon": "Redemption/Erhan",
+   "wiki": "Redemption/Erhan",
+   "order": 130
+  },
+  {
+   "key": "Terraria EyeofCthulhu",
+   "name": "Eye of Cthulhu",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/EyeofCthulhu",
+   "wiki": "Terraria/EyeofCthulhu",
+   "order": 140
+  },
+  {
+   "key": "SOTS Glowmoth",
+   "name": "Glowmoth",
+   "mod": "SOTS",
+   "kind": "boss",
+   "icon": "SOTS/Glowmoth",
+   "wiki": "SOTS/Glowmoth",
+   "order": 150
+  },
+  {
+   "key": "Redemption Keeper",
+   "name": "The Keeper",
+   "mod": "Redemption",
+   "kind": "boss",
+   "icon": "Redemption/Keeper",
+   "wiki": "Redemption/Keeper",
+   "order": 160
+  },
+  {
+   "key": "Redemption SkullDigger",
+   "name": "Skull Digger",
+   "mod": "Redemption",
+   "kind": "miniboss",
+   "icon": "Redemption/SkullDigger",
+   "wiki": "Redemption/SkullDigger",
+   "order": 170
+  },
+  {
+   "key": "Terraria BloodMoon",
+   "name": "Blood Moon",
+   "mod": "Terraria",
+   "kind": "event",
+   "icon": "Terraria/BloodNautilus",
+   "wiki": "Terraria/BloodNautilus",
+   "order": 180
+  },
+  {
+   "key": "ThoriumMod PatchWerk",
+   "name": "Patch Werk",
+   "mod": "ThoriumMod",
+   "kind": "miniboss",
+   "icon": "ThoriumMod/PatchWerk",
+   "wiki": "ThoriumMod/PatchWerk",
+   "order": 190
+  },
+  {
+   "key": "CalamityMod AcidRainT1",
+   "name": "Acid Rain",
+   "mod": "CalamityMod",
+   "kind": "event",
+   "icon": null,
+   "wiki": "CalamityMod/AcidRainT1",
+   "order": 200
+  },
+  {
+   "key": "CalamityMod Crabulon",
+   "name": "Crabulon",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/Crabulon",
+   "wiki": "CalamityMod/Crabulon",
+   "order": 210
+  },
+  {
+   "key": "Terraria BrainofCthulhu",
+   "name": "Brain of Cthulhu",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/BrainofCthulhu",
+   "wiki": "Terraria/BrainofCthulhu",
+   "order": 220
+  },
+  {
+   "key": "Terraria EaterofWorlds",
+   "name": "Eater of Worlds",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/EaterofWorldsHead",
+   "wiki": "Terraria/EaterofWorldsHead",
+   "order": 230
+  },
+  {
+   "key": "ThoriumMod QueenJellyfish",
+   "name": "Queen Jellyfish",
+   "mod": "ThoriumMod",
+   "kind": "boss",
+   "icon": "ThoriumMod/QueenJellyfish",
+   "wiki": "ThoriumMod/QueenJellyfish",
+   "order": 240
+  },
+  {
+   "key": "Terraria GoblinArmy",
+   "name": "Goblin Army",
+   "mod": "Terraria",
+   "kind": "event",
+   "icon": null,
+   "wiki": "Terraria/GoblinArmy",
+   "order": 250
+  },
+  {
+   "key": "Redemption EaglecrestGolem",
+   "name": "Eaglecrest Golem",
+   "mod": "Redemption",
+   "kind": "miniboss",
+   "icon": "Redemption/EaglecrestGolem",
+   "wiki": "Redemption/EaglecrestGolem",
+   "order": 260
+  },
+  {
+   "key": "ContinentOfJourney CoJGoblinChariot",
+   "name": "Goblin Chariot",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/GoblinChariot",
+   "wiki": "ContinentOfJourney/GoblinChariot",
+   "order": 270
+  },
+  {
+   "key": "Redemption SoI",
+   "name": "Seed of Infection",
+   "mod": "Redemption",
+   "kind": "boss",
+   "icon": "Redemption/SoI",
+   "wiki": "Redemption/SoI",
+   "order": 280
+  },
+  {
+   "key": "Terraria OldOnesArmy",
+   "name": "Old One's Army",
+   "mod": "Terraria",
+   "kind": "event",
+   "icon": "Terraria/DD2EterniaCrystal",
+   "wiki": "Terraria/DD2Betsy",
+   "order": 290
+  },
+  {
+   "key": "Terraria DD2DarkMageT3",
+   "name": "Dark Mage",
+   "mod": "Terraria",
+   "kind": "miniboss",
+   "icon": "Terraria/DD2DarkMageT3",
+   "wiki": "Terraria/DD2DarkMageT3",
+   "order": 300
+  },
+  {
+   "key": "ThoriumMod Viscount",
+   "name": "Viscount",
+   "mod": "ThoriumMod",
+   "kind": "boss",
+   "icon": "ThoriumMod/Viscount",
+   "wiki": "ThoriumMod/Viscount",
+   "order": 310
+  },
+  {
+   "key": "ThoriumMod CorpseBloom",
+   "name": "Corpse Bloom",
+   "mod": "ThoriumMod",
+   "kind": "miniboss",
+   "icon": null,
+   "wiki": "ThoriumMod/CorpseBloom",
+   "order": 320
+  },
+  {
+   "key": "CalamityMod HiveMind",
+   "name": "The Hive Mind",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/HiveMind",
+   "wiki": "CalamityMod/HiveMind",
+   "order": 330
+  },
+  {
+   "key": "CalamityMod Perforators",
+   "name": "The Perforators",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/PerforatorHive",
+   "wiki": "CalamityMod/PerforatorHive",
+   "order": 340
+  },
+  {
+   "key": "Terraria QueenBee",
+   "name": "Queen Bee",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/QueenBee",
+   "wiki": "Terraria/QueenBee",
+   "order": 350
+  },
+  {
+   "key": "SOTS PutridPinkyPhase2",
+   "name": "Putrid Pinky",
+   "mod": "SOTS",
+   "kind": "boss",
+   "icon": "SOTS/PutridPinkyPhase2",
+   "wiki": "SOTS/PutridPinkyPhase2",
+   "order": 360
+  },
+  {
+   "key": "ContinentOfJourney CoJBigDipper",
+   "name": "Big Dipper",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/BigDipper",
+   "wiki": "ContinentOfJourney/BigDipper",
+   "order": 370
+  },
+  {
+   "key": "SOTS PharaohsCurse",
+   "name": "Pharaoh's Curse",
+   "mod": "SOTS",
+   "kind": "boss",
+   "icon": "SOTS/PharaohsCurse",
+   "wiki": "SOTS/PharaohsCurse",
+   "order": 380
+  },
+  {
+   "key": "Terraria Deerclops",
+   "name": "Deerclops",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/Deerclops",
+   "wiki": "Terraria/Deerclops",
+   "order": 390
+  },
+  {
+   "key": "Terraria Skeletron",
+   "name": "Skeletron",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/SkeletronHead",
+   "wiki": "Terraria/SkeletronHead",
+   "order": 400
+  },
+  {
+   "key": "Redemption Calavia",
+   "name": "Calavia",
+   "mod": "Redemption",
+   "kind": "miniboss",
+   "icon": "Redemption/Calavia",
+   "wiki": "Redemption/Calavia",
+   "order": 410
+  },
+  {
+   "key": "ThoriumMod Illusionist",
+   "name": "Illusionist",
+   "mod": "ThoriumMod",
+   "kind": "miniboss",
+   "icon": "ThoriumMod/Illusionist",
+   "wiki": "ThoriumMod/Illusionist",
+   "order": 420
+  },
+  {
+   "key": "ContinentOfJourney CoJPuppetOpera",
+   "name": "Puppet Opera",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/PuppetOpera",
+   "wiki": "ContinentOfJourney/PuppetOpera",
+   "order": 430
+  },
+  {
+   "key": "Consolaria Turkor",
+   "name": "Turkor The Ungrateful",
+   "mod": "Consolaria",
+   "kind": "boss",
+   "icon": "Consolaria/TurkortheUngrateful",
+   "wiki": "Consolaria/TurkortheUngrateful",
+   "order": 440
+  },
+  {
+   "key": "ThoriumMod GraniteEnergyStorm",
+   "name": "Granite Energy Storm",
+   "mod": "ThoriumMod",
+   "kind": "boss",
+   "icon": "ThoriumMod/GraniteEnergyStorm",
+   "wiki": "ThoriumMod/GraniteEnergyStorm",
+   "order": 450
+  },
+  {
+   "key": "ContinentOfJourney CoJMarquisMoonsquid",
+   "name": "Marquis Moonsquid",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/MarquisMoonsquid",
+   "wiki": "ContinentOfJourney/MarquisMoonsquid",
+   "order": 460
+  },
+  {
+   "key": "ThoriumMod BuriedChampion",
+   "name": "Buried Champion",
+   "mod": "ThoriumMod",
+   "kind": "boss",
+   "icon": "ThoriumMod/BuriedChampion",
+   "wiki": "ThoriumMod/BuriedChampion",
+   "order": 470
+  },
+  {
+   "key": "CalamityMod SlimeGod",
+   "name": "The Slime God",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/SlimeGodCore",
+   "wiki": "CalamityMod/SlimeGodCore",
+   "order": 480
+  },
+  {
+   "key": "SOTS Excavator",
+   "name": "The Excavator",
+   "mod": "SOTS",
+   "kind": "boss",
+   "icon": "SOTS/Excavator",
+   "wiki": "SOTS/Excavator",
+   "order": 490
+  },
+  {
+   "key": "SOTS TheAdvisorHead",
+   "name": "The Advisor",
+   "mod": "SOTS",
+   "kind": "boss",
+   "icon": null,
+   "wiki": "SOTS/TheAdvisorHead",
+   "order": 500
+  },
+  {
+   "key": "ThoriumMod StarScouter",
+   "name": "Star Scouter",
+   "mod": "ThoriumMod",
+   "kind": "boss",
+   "icon": "ThoriumMod/StarScouter",
+   "wiki": "ThoriumMod/StarScouter",
+   "order": 510
+  },
+  {
+   "key": "Terraria WallofFlesh",
+   "name": "Wall of Flesh",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/WallofFlesh",
+   "wiki": "Terraria/WallofFlesh",
+   "order": 520
+  },
+  {
+   "key": "ThoriumMod BoreanStrider",
+   "name": "Borean Strider",
+   "mod": "ThoriumMod",
+   "kind": "boss",
+   "icon": "ThoriumMod/BoreanStrider",
+   "wiki": "ThoriumMod/BoreanStrider",
+   "order": 530
+  },
+  {
+   "key": "Terraria FrostLegion",
+   "name": "Frost Legion",
+   "mod": "Terraria",
+   "kind": "event",
+   "icon": null,
+   "wiki": "Terraria/FrostLegion",
+   "order": 540
+  },
+  {
+   "key": "Terraria PirateInvasion",
+   "name": "Pirate Invasion",
+   "mod": "Terraria",
+   "kind": "event",
+   "icon": "Terraria/PirateShip",
+   "wiki": "Terraria/PirateInvasion",
+   "order": 550
+  },
+  {
+   "key": "Terraria PirateShip",
+   "name": "Flying Dutchman",
+   "mod": "Terraria",
+   "kind": "miniboss",
+   "icon": "Terraria/PirateShip",
+   "wiki": "Terraria/PirateShip",
+   "order": 560
+  },
+  {
+   "key": "ThoriumMod FallenBeholder",
+   "name": "Fallen Beholder",
+   "mod": "ThoriumMod",
+   "kind": "boss",
+   "icon": "ThoriumMod/FallenBeholder",
+   "wiki": "ThoriumMod/FallenBeholder",
+   "order": 570
+  },
+  {
+   "key": "InfernumMode Dreadnautilus",
+   "name": "Dreadnautilus",
+   "mod": "InfernumMode",
+   "kind": "boss",
+   "icon": "Terraria/BloodNautilus",
+   "wiki": "Terraria/BloodNautilus",
+   "order": 580
+  },
+  {
+   "key": "Terraria QueenSlimeBoss",
+   "name": "Queen Slime",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/QueenSlimeBoss",
+   "wiki": "Terraria/QueenSlimeBoss",
+   "order": 590
+  },
+  {
+   "key": "ContinentOfJourney CoJWeatherReporter",
+   "name": "Weather Reporter",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/WeatherReport",
+   "wiki": "ContinentOfJourney/CoJWeatherReporter",
+   "order": 600
+  },
+  {
+   "key": "CalamityMod Cryogen",
+   "name": "Cryogen",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/Cryogen",
+   "wiki": "CalamityMod/Cryogen",
+   "order": 610
+  },
+  {
+   "key": "Clamity Pyrogen",
+   "name": "Pyrogen",
+   "mod": "Clamity",
+   "kind": "boss",
+   "icon": "Clamity/PyrogenBoss",
+   "wiki": "Clamity/Pyrogen",
+   "order": 620
+  },
+  {
+   "key": "Terraria TheTwins",
+   "name": "The Twins",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/Retinazer",
+   "wiki": "Terraria/Retinazer",
+   "order": 630
+  },
+  {
+   "key": "CalamityMod AquaticScourge",
+   "name": "Aquatic Scourge",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/AquaticScourgeHead",
+   "wiki": "CalamityMod/AquaticScourgeHead",
+   "order": 640
+  },
+  {
+   "key": "CalamityMod AcidRainT2",
+   "name": "Acid Rain (Tier 2)",
+   "mod": "CalamityMod",
+   "kind": "event",
+   "icon": "CalamityMod/CragmawMire",
+   "wiki": "CalamityMod/AcidRainT2",
+   "order": 650
+  },
+  {
+   "key": "CalamityMod CragmawMire",
+   "name": "Cragmaw Mire",
+   "mod": "CalamityMod",
+   "kind": "miniboss",
+   "icon": "CalamityMod/CragmawMire",
+   "wiki": "CalamityMod/CragmawMire",
+   "order": 660
+  },
+  {
+   "key": "Terraria TheDestroyer",
+   "name": "The Destroyer",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/TheDestroyer",
+   "wiki": "Terraria/TheDestroyer",
+   "order": 670
+  },
+  {
+   "key": "CalamityMod BrimstoneElemental",
+   "name": "Brimstone Elemental",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/BrimstoneElemental",
+   "wiki": "CalamityMod/BrimstoneElemental",
+   "order": 680
+  },
+  {
+   "key": "Terraria SkeletronPrime",
+   "name": "Skeletron Prime",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/SkeletronPrime",
+   "wiki": "Terraria/SkeletronPrime",
+   "order": 690
+  },
+  {
+   "key": "SOTS NewPolaris",
+   "name": "Polaris",
+   "mod": "SOTS",
+   "kind": "boss",
+   "icon": "SOTS/NewPolaris",
+   "wiki": "SOTS/NewPolaris",
+   "order": 700
+  },
+  {
+   "key": "Terraria DD2OgreT3",
+   "name": "Ogre",
+   "mod": "Terraria",
+   "kind": "miniboss",
+   "icon": "Terraria/DD2OgreT3",
+   "wiki": "Terraria/DD2OgreT3",
+   "order": 710
+  },
+  {
+   "key": "Redemption AbandonedLaboratory",
+   "name": "Abandoned Laboratory",
+   "mod": "Redemption",
+   "kind": "event",
+   "icon": "Redemption/JanitorBot",
+   "wiki": "Redemption/JanitorBot",
+   "order": 720
+  },
+  {
+   "key": "ContinentOfJourney CoJPriestessRod",
+   "name": "Priestess Rod",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/PriestessRod",
+   "wiki": "ContinentOfJourney/PriestessRod",
+   "order": 730
+  },
+  {
+   "key": "Terraria Eclipse",
+   "name": "Eclipse",
+   "mod": "Terraria",
+   "kind": "event",
+   "icon": null,
+   "wiki": "Terraria/Eclipse",
+   "order": 740
+  },
+  {
+   "key": "ThoriumMod Lich",
+   "name": "Lich",
+   "mod": "ThoriumMod",
+   "kind": "boss",
+   "icon": "ThoriumMod/Lich",
+   "wiki": "ThoriumMod/Lich",
+   "order": 750
+  },
+  {
+   "key": "CalamityMod CalamitasClone",
+   "name": "Calamitas Clone",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/CalamitasClone",
+   "wiki": "CalamityMod/CalamitasClone",
+   "order": 760
+  },
+  {
+   "key": "Clamity Clamitas",
+   "name": "Clamitas, Supreme Clam",
+   "mod": "Clamity",
+   "kind": "boss",
+   "icon": "Clamity/ClamitasBoss",
+   "wiki": "Clamity/Clamitas",
+   "order": 770
+  },
+  {
+   "key": "Redemption KS3",
+   "name": "King Slayer III",
+   "mod": "Redemption",
+   "kind": "boss",
+   "icon": "Redemption/KS3",
+   "wiki": "Redemption/KS3",
+   "order": 780
+  },
+  {
+   "key": "Terraria Plantera",
+   "name": "Plantera",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/Plantera",
+   "wiki": "Terraria/Plantera",
+   "order": 790
+  },
+  {
+   "key": "Redemption OmegaCleaver",
+   "name": "1st Omega Prototype",
+   "mod": "Redemption",
+   "kind": "boss",
+   "icon": "Redemption/OmegaCleaver",
+   "wiki": "Redemption/OmegaCleaver",
+   "order": 800
+  },
+  {
+   "key": "CalamityMod Leviathan",
+   "name": "Anahita & The Leviathan",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/Leviathan",
+   "wiki": "CalamityMod/Leviathan",
+   "order": 810
+  },
+  {
+   "key": "CalamityMod AstrumAureus",
+   "name": "Astrum Aureus",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/AstrumAureus",
+   "wiki": "CalamityMod/AstrumAureus",
+   "order": 820
+  },
+  {
+   "key": "Consolaria Ocram",
+   "name": "Ocram",
+   "mod": "Consolaria",
+   "kind": "boss",
+   "icon": "Consolaria/Ocram",
+   "wiki": "Consolaria/Ocram",
+   "order": 830
+  },
+  {
+   "key": "Terraria Golem",
+   "name": "Golem",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": null,
+   "wiki": "Terraria/Golem",
+   "order": 840
+  },
+  {
+   "key": "Terraria PumpkinMoon",
+   "name": "Pumpkin Moon",
+   "mod": "Terraria",
+   "kind": "event",
+   "icon": "Terraria/MourningWood",
+   "wiki": "Terraria/PumpkinMoon",
+   "order": 850
+  },
+  {
+   "key": "Terraria MourningWood",
+   "name": "Mourning Wood",
+   "mod": "Terraria",
+   "kind": "miniboss",
+   "icon": "Terraria/MourningWood",
+   "wiki": "Terraria/MourningWood",
+   "order": 860
+  },
+  {
+   "key": "Terraria Pumpking",
+   "name": "Pumpking",
+   "mod": "Terraria",
+   "kind": "miniboss",
+   "icon": "Terraria/Pumpking",
+   "wiki": "Terraria/Pumpking",
+   "order": 870
+  },
+  {
+   "key": "ContinentOfJourney CoJDiver",
+   "name": "Diver",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/Diver",
+   "wiki": "ContinentOfJourney/Diver",
+   "order": 880
+  },
+  {
+   "key": "Terraria FrostMoon",
+   "name": "Frost Moon",
+   "mod": "Terraria",
+   "kind": "event",
+   "icon": "Terraria/Everscream",
+   "wiki": "Terraria/FrostMoon",
+   "order": 890
+  },
+  {
+   "key": "Terraria Everscream",
+   "name": "Everscream",
+   "mod": "Terraria",
+   "kind": "miniboss",
+   "icon": "Terraria/Everscream",
+   "wiki": "Terraria/Everscream",
+   "order": 900
+  },
+  {
+   "key": "Terraria SantaNK1",
+   "name": "Santa-NK1",
+   "mod": "Terraria",
+   "kind": "miniboss",
+   "icon": "Terraria/SantaNK1",
+   "wiki": "Terraria/SantaNK1",
+   "order": 910
+  },
+  {
+   "key": "Terraria IceQueen",
+   "name": "Ice Queen",
+   "mod": "Terraria",
+   "kind": "miniboss",
+   "icon": "Terraria/IceQueen",
+   "wiki": "Terraria/IceQueen",
+   "order": 920
+  },
+  {
+   "key": "ContinentOfJourney CoJMotherbrain",
+   "name": "The Motherbrain",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/TheMotherbrain",
+   "wiki": "ContinentOfJourney/TheMotherbrain",
+   "order": 930
+  },
+  {
+   "key": "Terraria MartianMadness",
+   "name": "Martian Madness",
+   "mod": "Terraria",
+   "kind": "event",
+   "icon": "Terraria/MartianSaucerCore",
+   "wiki": "Terraria/MartianSaucerCore",
+   "order": 940
+  },
+  {
+   "key": "Terraria MartianSaucer",
+   "name": "Martian Saucer",
+   "mod": "Terraria",
+   "kind": "miniboss",
+   "icon": "Terraria/MartianSaucerCore",
+   "wiki": "Terraria/MartianSaucerCore",
+   "order": 950
+  },
+  {
+   "key": "ThoriumMod ForgottenOne",
+   "name": "Forgotten One",
+   "mod": "ThoriumMod",
+   "kind": "boss",
+   "icon": "ThoriumMod/ForgottenOne",
+   "wiki": "ThoriumMod/ForgottenOne",
+   "order": 960
+  },
+  {
+   "key": "Redemption Gigapora",
+   "name": "2nd Omega Prototype",
+   "mod": "Redemption",
+   "kind": "boss",
+   "icon": "Redemption/Gigapora",
+   "wiki": "Redemption/Gigapora",
+   "order": 970
+  },
+  {
+   "key": "Terraria DukeFishron",
+   "name": "Duke Fishron",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/DukeFishron",
+   "wiki": "Terraria/DukeFishron",
+   "order": 980
+  },
+  {
+   "key": "CalamityMod PlaguebringerGoliath",
+   "name": "The Plaguebringer Goliath",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/PlaguebringerGoliath",
+   "wiki": "CalamityMod/PlaguebringerGoliath",
+   "order": 990
+  },
+  {
+   "key": "Terraria HallowBoss",
+   "name": "Empress of Light",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/HallowBoss",
+   "wiki": "Terraria/HallowBoss",
+   "order": 1000
+  },
+  {
+   "key": "Terraria DD2Betsy",
+   "name": "Betsy",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/DD2Betsy",
+   "wiki": "Terraria/DD2Betsy",
+   "order": 1010
+  },
+  {
+   "key": "SOTS Lux",
+   "name": "Lux",
+   "mod": "SOTS",
+   "kind": "boss",
+   "icon": "SOTS/Lux",
+   "wiki": "SOTS/Lux",
+   "order": 1020
+  },
+  {
+   "key": "CalamityMod Ravager",
+   "name": "Ravager",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/RavagerBody",
+   "wiki": "CalamityMod/RavagerBody",
+   "order": 1030
+  },
+  {
+   "key": "Terraria CultistBoss",
+   "name": "Lunatic Cultist",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/CultistBoss",
+   "wiki": "Terraria/CultistBoss",
+   "order": 1040
+  },
+  {
+   "key": "Terraria LunarEvent",
+   "name": "Celestial Pillars",
+   "mod": "Terraria",
+   "kind": "event",
+   "icon": "Terraria/LunarTowerSolar",
+   "wiki": "Terraria/LunarEvent",
+   "order": 1050
+  },
+  {
+   "key": "CalamityMod AstrumDeus",
+   "name": "Astrum Deus",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/AstrumDeusHead",
+   "wiki": "CalamityMod/AstrumDeusHead",
+   "order": 1060
+  },
+  {
+   "key": "CalamityMod GreatSandShark",
+   "name": "Great Sand Shark",
+   "mod": "CalamityMod",
+   "kind": "miniboss",
+   "icon": "CalamityMod/GreatSandShark",
+   "wiki": "CalamityMod/GreatSandShark",
+   "order": 1070
+  },
+  {
+   "key": "InfernumMode BereftVassal",
+   "name": "Bereft Vassal",
+   "mod": "InfernumMode",
+   "kind": "boss",
+   "icon": "InfernumMode/BereftVassal",
+   "wiki": "InfernumMode/BereftVassal",
+   "order": 1080
+  },
+  {
+   "key": "SOTS SubspaceSerpentHead",
+   "name": "Subspace Serpent",
+   "mod": "SOTS",
+   "kind": "boss",
+   "icon": "SOTS/SubspaceSerpentHead",
+   "wiki": "SOTS/SubspaceSerpentHead",
+   "order": 1090
+  },
+  {
+   "key": "CatalystMod Astrageldon",
+   "name": "Astrageldon",
+   "mod": "CatalystMod",
+   "kind": "boss",
+   "icon": "CatalystMod/Astrageldon",
+   "wiki": "CatalystMod/Astrageldon",
+   "order": 1100
+  },
+  {
+   "key": "Terraria MoonLord",
+   "name": "Moon Lord",
+   "mod": "Terraria",
+   "kind": "boss",
+   "icon": "Terraria/MoonLordHead",
+   "wiki": "Terraria/MoonLordHead",
+   "order": 1110
+  },
+  {
+   "key": "Redemption AbandonedLaboratory2",
+   "name": "Abandoned Laboratory Revisit",
+   "mod": "Redemption",
+   "kind": "event",
+   "icon": "Redemption/ProtectorVolt",
+   "wiki": "Redemption/ProtectorVolt",
+   "order": 1120
+  },
+  {
+   "key": "Redemption OO",
+   "name": "3rd Omega Prototype",
+   "mod": "Redemption",
+   "kind": "boss",
+   "icon": "Redemption/OO",
+   "wiki": "Redemption/OO",
+   "order": 1130
+  },
+  {
+   "key": "ContinentOfJourney CoJWallOfShadow",
+   "name": "Wall of Shadow",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/WallofShadow",
+   "wiki": "ContinentOfJourney/WallofShadow",
+   "order": 1140
+  },
+  {
+   "key": "CalamityMod ProfanedGuardians",
+   "name": "Profaned Guardians",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/ProfanedGuardianCommander",
+   "wiki": "CalamityMod/ProfanedGuardianCommander",
+   "order": 1150
+  },
+  {
+   "key": "CalamityMod Dragonfolly",
+   "name": "Dragonfolly",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/Dragonfolly",
+   "wiki": "CalamityMod/Dragonfolly",
+   "order": 1160
+  },
+  {
+   "key": "CalamityMod Providence",
+   "name": "Providence, the Profaned Goddess",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/Providence",
+   "wiki": "CalamityMod/Providence",
+   "order": 1170
+  },
+  {
+   "key": "ContinentOfJourney CoJSlimeGod",
+   "name": "Slime of Divinity",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/SlimeGod",
+   "wiki": "ContinentOfJourney/SlimeGod",
+   "order": 1180
+  },
+  {
+   "key": "ContinentOfJourney CoJOverwatcher",
+   "name": "The Overwatcher",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/TheOverwatcher",
+   "wiki": "ContinentOfJourney/TheOverwatcher",
+   "order": 1190
+  },
+  {
+   "key": "ContinentOfJourney CoJLifebringer",
+   "name": "The Lifebringer",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/TheLifebringerHead",
+   "wiki": "ContinentOfJourney/TheLifebringerHead",
+   "order": 1200
+  },
+  {
+   "key": "ContinentOfJourney CoJMaterealizer",
+   "name": "The Materealizer",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/TheMaterealizer",
+   "wiki": "ContinentOfJourney/TheMaterealizer",
+   "order": 1210
+  },
+  {
+   "key": "CalamityMod CeaselessVoid",
+   "name": "Ceaseless Void",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/CeaselessVoid",
+   "wiki": "CalamityMod/CeaselessVoid",
+   "order": 1220
+  },
+  {
+   "key": "CalamityMod StormWeaver",
+   "name": "Storm Weaver",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/StormWeaverHead",
+   "wiki": "CalamityMod/StormWeaverHead",
+   "order": 1230
+  },
+  {
+   "key": "CalamityMod Signus",
+   "name": "Signus",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/Signus",
+   "wiki": "CalamityMod/Signus",
+   "order": 1240
+  },
+  {
+   "key": "Redemption PZ",
+   "name": "Patient Zero",
+   "mod": "Redemption",
+   "kind": "boss",
+   "icon": "Redemption/PZ",
+   "wiki": "Redemption/PZ",
+   "order": 1250
+  },
+  {
+   "key": "Redemption EaglecrestGolem2",
+   "name": "Eaglecrest Golem Rematch",
+   "mod": "Redemption",
+   "kind": "boss",
+   "icon": "Redemption/EaglecrestGolem2",
+   "wiki": "Redemption/EaglecrestGolem2",
+   "order": 1260
+  },
+  {
+   "key": "Redemption AncientDeityDuo",
+   "name": "Ancient Deity Duo",
+   "mod": "Redemption",
+   "kind": "boss",
+   "icon": "Redemption/Ukko",
+   "wiki": "Redemption/Ukko",
+   "order": 1270
+  },
+  {
+   "key": "YouBoss Yourself",
+   "name": "Terra Blade",
+   "mod": "YouBoss",
+   "kind": "boss",
+   "icon": null,
+   "wiki": "YouBoss/Yourself",
+   "order": 1280
+  },
+  {
+   "key": "CalamityMod Polterghast",
+   "name": "Polterghast",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/Polterghast",
+   "wiki": "CalamityMod/Polterghast",
+   "order": 1290
+  },
+  {
+   "key": "CalamityMod AcidRainT3",
+   "name": "Acid Rain (Tier 3)",
+   "mod": "CalamityMod",
+   "kind": "event",
+   "icon": "CalamityMod/CragmawMire",
+   "wiki": "CalamityMod/AcidRainT3",
+   "order": 1300
+  },
+  {
+   "key": "CalamityMod Mauler",
+   "name": "Mauler",
+   "mod": "CalamityMod",
+   "kind": "miniboss",
+   "icon": "CalamityMod/Mauler",
+   "wiki": "CalamityMod/Mauler",
+   "order": 1310
+  },
+  {
+   "key": "CalamityMod NuclearTerror",
+   "name": "Nuclear Terror",
+   "mod": "CalamityMod",
+   "kind": "miniboss",
+   "icon": "CalamityMod/NuclearTerror",
+   "wiki": "CalamityMod/NuclearTerror",
+   "order": 1320
+  },
+  {
+   "key": "CalamityMod OldDuke",
+   "name": "Old Duke",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/OldDuke",
+   "wiki": "CalamityMod/OldDuke",
+   "order": 1330
+  },
+  {
+   "key": "ContinentOfJourney CoJScarabBelief",
+   "name": "Scarab Belief",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/ScarabBelief",
+   "wiki": "ContinentOfJourney/ScarabBelief",
+   "order": 1340
+  },
+  {
+   "key": "CalamityMod DevourerofGods",
+   "name": "Devourer of Gods",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": null,
+   "wiki": "CalamityMod/DevourerofGodsHead",
+   "order": 1350
+  },
+  {
+   "key": "Redemption Nebuleus",
+   "name": "Nebuleus",
+   "mod": "Redemption",
+   "kind": "boss",
+   "icon": "Redemption/Nebuleus",
+   "wiki": "Redemption/Nebuleus",
+   "order": 1360
+  },
+  {
+   "key": "ThoriumMod ThePrimordials",
+   "name": "The Primordials",
+   "mod": "ThoriumMod",
+   "kind": "boss",
+   "icon": "ThoriumMod/DreamEater",
+   "wiki": "ThoriumMod/DreamEater",
+   "order": 1370
+  },
+  {
+   "key": "ContinentOfJourney CoJOrdeals",
+   "name": "Ordeals",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/Trial_Hallow",
+   "wiki": "ContinentOfJourney/Trial_Hallow",
+   "order": 1380
+  },
+  {
+   "key": "ContinentOfJourney CoJWorldsEndEverlastingFallingWhale",
+   "name": "World's End Everlasting Falling Whale",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/WorldsEndEverlastingFallingWhale",
+   "wiki": "ContinentOfJourney/WorldsEndEverlastingFallingWhale",
+   "order": 1390
+  },
+  {
+   "key": "CalamityMod Yharon",
+   "name": "Yharon",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/Yharon",
+   "wiki": "CalamityMod/Yharon",
+   "order": 1400
+  },
+  {
+   "key": "Clamity WallOfBronze",
+   "name": "Wall of Bronze",
+   "mod": "Clamity",
+   "kind": "boss",
+   "icon": "Clamity/WallOfBronze",
+   "wiki": "Clamity/WallOfBronze",
+   "order": 1410
+  },
+  {
+   "key": "InfernumMode PrimordialWyrm",
+   "name": "Primordial Wyrm",
+   "mod": "InfernumMode",
+   "kind": "boss",
+   "icon": "CalamityMod/PrimordialWyrmHead",
+   "wiki": "CalamityMod/PrimordialWyrmHead",
+   "order": 1420
+  },
+  {
+   "key": "CalamityMod ExoMechs",
+   "name": "The Exo Mechs",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/AresBody",
+   "wiki": "CalamityMod/Apollo",
+   "order": 1430
+  },
+  {
+   "key": "CalamityMod Calamitas",
+   "name": "Supreme Witch, Calamitas",
+   "mod": "CalamityMod",
+   "kind": "boss",
+   "icon": "CalamityMod/SupremeCalamitas",
+   "wiki": "CalamityMod/SupremeCalamitas",
+   "order": 1440
+  },
+  {
+   "key": "NoxusBoss Mars",
+   "name": "XG-07 Mars",
+   "mod": "NoxusBoss",
+   "kind": "boss",
+   "icon": "NoxusBoss/MarsBody",
+   "wiki": "NoxusBoss/MarsBody",
+   "order": 1450
+  },
+  {
+   "key": "CalamityHunt Goozma",
+   "name": "Goozma",
+   "mod": "CalamityHunt",
+   "kind": "boss",
+   "icon": "CalamityHunt/Goozma",
+   "wiki": "CalamityHunt/Goozma",
+   "order": 1460
+  },
+  {
+   "key": "ContinentOfJourney CoJSon",
+   "name": "The Son",
+   "mod": "ContinentOfJourney",
+   "kind": "boss",
+   "icon": "ContinentOfJourney/TheSon",
+   "wiki": "ContinentOfJourney/TheSon",
+   "order": 1470
+  },
+  {
+   "key": "NoxusBoss AvatarOfEmptiness",
+   "name": "The Avatar of Emptiness",
+   "mod": "NoxusBoss",
+   "kind": "boss",
+   "icon": "NoxusBoss/AvatarOfEmptiness",
+   "wiki": "NoxusBoss/AvatarOfEmptiness",
+   "order": 1480
+  },
+  {
+   "key": "NoxusBoss NamelessDeity",
+   "name": "Nameless Deity",
+   "mod": "NoxusBoss",
+   "kind": "boss",
+   "icon": null,
+   "wiki": "NoxusBoss/NamelessDeityBoss",
+   "order": 1490
+  },
+  {
+   "key": "CalamityMod BossRush",
+   "name": "Boss Rush",
+   "mod": "CalamityMod",
+   "kind": "event",
+   "icon": null,
+   "wiki": "CalamityMod/BossRush",
+   "order": 1500
+  }
+ ]
+}
