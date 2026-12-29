@@ -51,7 +51,6 @@ function searchLink(key, modes, name) {
 }
 
 function go(url) {
-//i felt so considerate when i added this
   document.getElementById("msg").innerHTML = 'Opening wiki… <a href="' + url.replace(/"/g, "%22") + '">click here</a> if nothing happens.';
   location.replace(url);
 }

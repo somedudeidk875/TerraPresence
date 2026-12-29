@@ -27,7 +27,6 @@
     font: inherit; font-size: 14px; background: #fff; color: #000;
     border: 1px solid #000; padding: 4px 12px; cursor: pointer;
   }
-  nav button[aria-selected="true"] { background: #000; color: #fff; }
   #bosses { margin: 0 auto; width: max-content; max-width: 100%; font-size: clamp(11px, 2.3vw, 15px); }
   #bosses[hidden], pre[hidden] { display: none; }
   #bosses .head { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 10px; }
@@ -80,7 +79,119 @@ function parse(text) {
     else if (key === "m") data.missing = parseInt(val, 10) || 0;
   }
   data.boss = parseBossLines(text);
+  data.stats = null;
+  data.world = null;
+  for (const line of text.split("\n")) {
+    if (line.startsWith("s:")) data.stats = line.slice(2).split("|");
+    else if (line.startsWith("g:")) data.world = line.slice(2).split("|");
+  }
   return data;
+}
+
+function kvRows(pairs, colWidth = 30) {
+  const rows = [];
+  let pending = null;
+  const cell = ([label, value]) => (label + " ").padEnd(17, ".") + " " + value;
+  for (const pair of pairs) {
+    const text = cell(pair);
+    if (text.length > colWidth) {
+      if (pending) { rows.push(pending); pending = null; }
+      rows.push(text);
+    } else if (pending) {
+      rows.push(pending.padEnd(colWidth) + "  " + text);
+      pending = null;
+    } else {
+      pending = text;
+    }
+  }
+  if (pending) rows.push(pending);
+  return rows;
+}
+
+function banner(title, subtitle) {
+  return [
+    { raw: "╔" + "═".repeat(W) + "╗", cls: null },
+    { raw: "║" + center(title, W) + "║", cls: null },
+    { raw: "║" + center(subtitle, W) + "║", cls: null },
+    { raw: "╚" + "═".repeat(W) + "╝", cls: null },
+    { raw: "", cls: null },
+  ];
+}
+
+const pct = v => (parseFloat(v) >= 0 ? "+" : "") + v + "%";
+function classText(v) {
+  if (!v || v === "-") return null;
+  const [dmg, crit] = v.split(",");
+  return crit !== undefined ? `${pct(dmg)} damage · ${crit}% crit` : `${pct(dmg)} damage`;
+}
+
+function parseExtras(text) {
+  const extras = { stats: null, world: null, boss: parseBossLines(text) };
+  for (const line of text.split("\n")) {
+    if (line.startsWith("s:")) extras.stats = line.slice(2).split("|");
+    else if (line.startsWith("g:")) extras.world = line.slice(2).split("|");
+  }
+  return extras;
+}
+
+function renderStats(d) {
+  const s = d.stats;
+  const [life, regen, mana, def, dr, voidText, melee, ranged, magic, summon, rogue, minions, move, flight, mount] = s;
+  const lines = banner("STATS", d.player);
+  const survival = [["Max Life", life], ["Life Regen", regen + "/s"], ["Max Mana", mana], ["Defense", def], ["Damage Reduction", dr + "%"]];
+  if (voidText && voidText !== "-") survival.push(["Void", voidText]);
+  lines.push(...box("SURVIVAL", kvRows(survival), W + 2));
+  lines.push({ raw: "", cls: null });
+  const offense = [["Melee", classText(melee)], ["Ranged", classText(ranged)], ["Magic", classText(magic)], ["Summon", classText(summon)], ["Rogue", classText(rogue)]]
+    .filter(p => p[1]);
+  offense.push(["Minion Slots", minions]);
+  lines.push(...box("OFFENSE", kvRows(offense), W + 2));
+  lines.push({ raw: "", cls: null });
+  const flightTime = parseFloat(flight) > 0 ? flight + " s" : "No wings";
+  lines.push(...box("MOBILITY", kvRows([["Move Speed", pct(move)], ["Flight Time", flightTime], ["Mount", mount === "-" ? "None" : mount]]), W + 2));
+  return lines.map(l => esc(l.raw)).join("\n");
+}
+
+function clockText(phase, minutes) {
+  const m = parseInt(minutes, 10) || 0;
+  const h24 = Math.floor(m / 60), mm = String(m % 60).padStart(2, "0");
+  const h12 = ((h24 + 11) % 12) + 1;
+  return `${phase === "d" ? "Day" : "Night"}, ${h12}:${mm} ${h24 < 12 ? "AM" : "PM"}`;
+}
+
+function progressCounts(boss, catalog, kind) {
+  if (!boss || !catalog) return null;
+  let done = 0, total = 0;
+  catalog.entries.forEach((entry, index) => {
+    if (entry.kind !== kind) return;
+    const state = (parseInt(boss.status[index] || "0", 10) || 0) % 4;
+    if (state === 0) return;
+    total++;
+    if (state >= 2) done++;
+  });
+  return total > 0 ? `${done} / ${total}` : null;
+}
+
+async function renderWorld(d, out) {
+  const [name, size, evil, hardmode, seed, difficulty, playedMinutes, deaths, phase, minutes] = d.world;
+  const played = parseInt(playedMinutes, 10) || 0;
+  const lines = banner("WORLD", name);
+  const world = [["Size", size], ["Evil", evil], ["Mode", hardmode === "1" ? "Hardmode" : "Pre-Hardmode"], ["Your Playtime", `${Math.floor(played / 60)} h ${played % 60} m`]];
+  if (seed && seed !== "-") world.push(["Seed", seed]);
+  world.push(["Difficulty", difficulty]);
+  lines.push(...box("THIS WORLD", kvRows(world), W + 2));
+  lines.push({ raw: "", cls: null });
+
+  let catalog = null;
+  if (d.boss) { try { catalog = await loadCatalog(); } catch {} }
+  const progress = [];
+  const bosses = progressCounts(d.boss, catalog, "boss");
+  const events = progressCounts(d.boss, catalog, "event");
+  if (bosses) progress.push(["Bosses", bosses]);
+  if (events) progress.push(["Events", events]);
+  progress.push(["Deaths", deaths], ["Time", clockText(phase, minutes)]);
+  lines.push(...box("PROGRESS", kvRows(progress), W + 2));
+  out.innerHTML = lines.map(l => esc(l.raw)).join("\n");
 }
 
 function parseBossLines(text) {
@@ -130,7 +241,7 @@ function writeShowAll(value) {
 
 async function renderBosses(boss, container) {
   if (!boss) {
-    container.innerHTML = '<p class="note">No boss progress in this link since the player needs Boss Checklist enabled. (dev is too lazy to track this themselves)</p>';
+    container.innerHTML = '<p class="note">No boss progress in this link. The player needs Boss Checklist enabled.</p>';
     return;
   }
 
@@ -170,7 +281,7 @@ async function renderBosses(boss, container) {
       <button type="button" id="toggleAll">${showAll ? "Bosses only" : "Show minibosses, events &amp; hidden"}</button>
     </div>
     <ol>${list}</ol>
-    ${others > 0 ? `<p class="note">+ ${others} more from mods this page doesn't know yet (if you want to suggest support for a mod, suggest in this mod's comments)</p>` : ""}
+    ${others > 0 ? `<p class="note">+ ${others} more from mods this page doesn't know yet</p>` : ""}
     <p class="note">✓ defeated · ✓* marked as complete in Boss Checklist</p>`;
 
   container.querySelector("#toggleAll").addEventListener("click", () => {
@@ -301,12 +412,18 @@ function showTab(tab, data) {
   const bosses = document.getElementById("bosses");
   const tabs = [];
   if (data.loadout) tabs.push({ id: "loadout", label: "Loadout" });
-  if (data.boss || data.loadout) tabs.push({ id: "bosses", label: "Boss Progress" });
+  if (data.stats) tabs.push({ id: "stats", label: "Stats" });
+  if (data.world) tabs.push({ id: "world", label: "World" });
+  if (data.boss) tabs.push({ id: "bosses", label: "Boss Progress" });
+  if (data.mods) tabs.push({ id: "mods", label: "Mods" });
   setTabs(tabs, tab, next => showTab(next, data));
 
-  out.hidden = tab !== "loadout";
+  out.hidden = tab === "bosses";
   bosses.hidden = tab !== "bosses";
   if (tab === "loadout") out.innerHTML = render(data.loadout);
+  else if (tab === "stats") out.innerHTML = renderStats({ stats: data.stats, player: data.loadout ? data.loadout.player : "" });
+  else if (tab === "world") renderWorld({ world: data.world, boss: data.boss }, out).catch(() => { out.textContent = "Couldn't show the world info."; });
+  else if (tab === "mods") out.innerHTML = renderMods(data.mods);
   else renderBosses(data.boss, bosses).catch(() => { bosses.textContent = "Couldn't load the boss list."; });
 }
 
@@ -322,12 +439,14 @@ async function show() {
   }
   try {
     const text = await decodePayload(fragment);
-    if (text.startsWith("mods1")) out.innerHTML = renderMods(parseMods(text));
-    else if (text.startsWith("boss1")) showTab("bosses", { loadout: null, boss: parseBossLines(text) });
-    else {
-      const loadout = parse(text);
-      showTab("loadout", { loadout, boss: loadout.boss });
+    const extras = parseExtras(text);
+    if (text.startsWith("mods1")) {
+      const mods = parseMods(text);
+      if (extras.world || extras.boss) showTab(extras.world ? "world" : "bosses", { mods, world: extras.world, boss: extras.boss });
+      else out.innerHTML = renderMods(mods);
     }
+    else if (text.startsWith("boss1")) showTab("bosses", { world: extras.world, boss: extras.boss });
+    else showTab("loadout", { loadout: parse(text), stats: extras.stats, world: extras.world, boss: extras.boss });
   } catch (e) {
     out.textContent = "This loadout link is damaged or from an incompatible version.";
   }
