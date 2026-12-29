@@ -195,7 +195,7 @@ async function renderWorld(d, out) {
 }
 
 function parseBossLines(text) {
-  const boss = { catalog: 0, modes: ["default"], status: "", otherBosses: 0, otherEntries: 0 };
+  const boss = { catalog: 0, modes: ["default"], recolor: false, status: "", otherBosses: 0, otherEntries: 0 };
   let found = false;
   for (const line of text.split("\n")) {
     const i = line.indexOf(":");
@@ -203,6 +203,7 @@ function parseBossLines(text) {
     const key = line.slice(0, i), val = line.slice(i + 1);
     if (key === "k") { boss.catalog = parseInt(val, 10) || 0; found = true; }
     else if (key === "d") boss.modes = val ? val.split(",") : ["default"];
+    else if (key === "r") boss.recolor = val === "1";
     else if (key === "b") boss.status = val;
     else if (key === "o") boss.order = expandRanges(val);
     else if (key === "u") {
@@ -263,12 +264,14 @@ async function renderBosses(boss, container) {
 
   const defeated = rows.filter(r => r.state === 2).length;
   const marked = rows.filter(r => r.state === 3).length;
-  const others = showAll ? boss.otherBosses + boss.otherEntries : boss.otherBosses;
+  const unknown = [...boss.status.slice(catalog.entries.length)].filter(c => c !== "0").length;
+  const others = (showAll ? boss.otherBosses + boss.otherEntries : boss.otherBosses) + unknown;
 
   const list = rows.map(r => {
     const mark = r.state === 2 ? "✓" : r.state === 3 ? "✓*" : "";
-    const icon = r.entry.icon
-      ? `<img class="icon" src="icons/${r.entry.icon.split("/").map(encodeURIComponent).join("/")}.png" alt="">`
+    const iconKey = boss.recolor && r.entry.eicon ? r.entry.eicon : r.entry.icon;
+    const icon = iconKey
+      ? `<img class="icon" src="icons/${iconKey.split("/").map(encodeURIComponent).join("/")}.png" alt="">`
       : '<span class="noicon"></span>';
     const link = `wiki.html#${r.entry.wiki}%7C${modes}%7C${encodeURIComponent(r.entry.name)}`;
     const extra = [showAll && r.entry.kind !== "boss" ? r.entry.kind : "", r.hidden ? "hidden" : ""].filter(Boolean).join(", ");

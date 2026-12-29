@@ -53,7 +53,8 @@
    "kind": "boss",
    "icon": "Terraria/KingSlime",
    "wiki": "Terraria/KingSlime",
-   "order": 60
+   "order": 60,
+   "eicon": "Terraria-Eternity/KingSlime"
   },
   {
    "key": "Redemption Thorn",
@@ -125,7 +126,8 @@
    "kind": "boss",
    "icon": "Terraria/EyeofCthulhu",
    "wiki": "Terraria/EyeofCthulhu",
-   "order": 140
+   "order": 140,
+   "eicon": "Terraria-Eternity/EyeofCthulhu"
   },
   {
    "key": "SOTS Glowmoth",
@@ -197,7 +199,8 @@
    "kind": "boss",
    "icon": "Terraria/BrainofCthulhu",
    "wiki": "Terraria/BrainofCthulhu",
-   "order": 220
+   "order": 220,
+   "eicon": "Terraria-Eternity/BrainofCthulhu"
   },
   {
    "key": "Terraria EaterofWorlds",
@@ -206,7 +209,8 @@
    "kind": "boss",
    "icon": "Terraria/EaterofWorldsHead",
    "wiki": "Terraria/EaterofWorldsHead",
-   "order": 230
+   "order": 230,
+   "eicon": "Terraria-Eternity/EaterofWorldsHead"
   },
   {
    "key": "ThoriumMod QueenJellyfish",
@@ -314,7 +318,8 @@
    "kind": "boss",
    "icon": "Terraria/QueenBee",
    "wiki": "Terraria/QueenBee",
-   "order": 350
+   "order": 350,
+   "eicon": "Terraria-Eternity/QueenBee"
   },
   {
    "key": "SOTS PutridPinkyPhase2",
@@ -350,7 +355,8 @@
    "kind": "boss",
    "icon": "Terraria/Deerclops",
    "wiki": "Terraria/Deerclops",
-   "order": 390
+   "order": 390,
+   "eicon": "Terraria-Eternity/Deerclops"
   },
   {
    "key": "Terraria Skeletron",
@@ -359,7 +365,8 @@
    "kind": "boss",
    "icon": "Terraria/SkeletronHead",
    "wiki": "Terraria/SkeletronHead",
-   "order": 400
+   "order": 400,
+   "eicon": "Terraria-Eternity/SkeletronHead"
   },
   {
    "key": "Redemption Calavia",
@@ -467,7 +474,8 @@
    "kind": "boss",
    "icon": "Terraria/WallofFlesh",
    "wiki": "Terraria/WallofFlesh",
-   "order": 520
+   "order": 520,
+   "eicon": "Terraria-Eternity/WallofFlesh"
   },
   {
    "key": "ThoriumMod BoreanStrider",
@@ -530,7 +538,8 @@
    "kind": "boss",
    "icon": "Terraria/QueenSlimeBoss",
    "wiki": "Terraria/QueenSlimeBoss",
-   "order": 590
+   "order": 590,
+   "eicon": "Terraria-Eternity/QueenSlimeBoss"
   },
   {
    "key": "ContinentOfJourney CoJWeatherReporter",
@@ -566,7 +575,8 @@
    "kind": "boss",
    "icon": "Terraria/Retinazer",
    "wiki": "Terraria/Retinazer",
-   "order": 630
+   "order": 630,
+   "eicon": "Terraria-Eternity/Retinazer"
   },
   {
    "key": "CalamityMod AquaticScourge",
@@ -602,7 +612,8 @@
    "kind": "boss",
    "icon": "Terraria/TheDestroyer",
    "wiki": "Terraria/TheDestroyer",
-   "order": 670
+   "order": 670,
+   "eicon": "Terraria-Eternity/TheDestroyer"
   },
   {
    "key": "CalamityMod BrimstoneElemental",
@@ -620,7 +631,8 @@
    "kind": "boss",
    "icon": "Terraria/SkeletronPrime",
    "wiki": "Terraria/SkeletronPrime",
-   "order": 690
+   "order": 690,
+   "eicon": "Terraria-Eternity/SkeletronPrime"
   },
   {
    "key": "SOTS NewPolaris",
@@ -710,7 +722,8 @@
    "kind": "boss",
    "icon": "Terraria/Plantera",
    "wiki": "Terraria/Plantera",
-   "order": 790
+   "order": 790,
+   "eicon": "Terraria-Eternity/Plantera"
   },
   {
    "key": "Redemption OmegaCleaver",
@@ -753,9 +766,10 @@
    "name": "Golem",
    "mod": "Terraria",
    "kind": "boss",
-   "icon": null,
+   "icon": "Terraria/GolemHead",
    "wiki": "Terraria/Golem",
-   "order": 840
+   "order": 840,
+   "eicon": "Terraria-Eternity/GolemHead"
   },
   {
    "key": "Terraria PumpkinMoon",
@@ -881,7 +895,8 @@
    "kind": "boss",
    "icon": "Terraria/DukeFishron",
    "wiki": "Terraria/DukeFishron",
-   "order": 980
+   "order": 980,
+   "eicon": "Terraria-Eternity/DukeFishron"
   },
   {
    "key": "CalamityMod PlaguebringerGoliath",
@@ -899,7 +914,8 @@
    "kind": "boss",
    "icon": "Terraria/HallowBoss",
    "wiki": "Terraria/HallowBoss",
-   "order": 1000
+   "order": 1000,
+   "eicon": "Terraria-Eternity/HallowBoss"
   },
   {
    "key": "Terraria DD2Betsy",
@@ -908,7 +924,8 @@
    "kind": "boss",
    "icon": "Terraria/DD2Betsy",
    "wiki": "Terraria/DD2Betsy",
-   "order": 1010
+   "order": 1010,
+   "eicon": "Terraria-Eternity/DD2Betsy"
   },
   {
    "key": "SOTS Lux",
@@ -935,7 +952,8 @@
    "kind": "boss",
    "icon": "Terraria/CultistBoss",
    "wiki": "Terraria/CultistBoss",
-   "order": 1040
+   "order": 1040,
+   "eicon": "Terraria-Eternity/CultistBoss"
   },
   {
    "key": "Terraria LunarEvent",
@@ -998,7 +1016,8 @@
    "kind": "boss",
    "icon": "Terraria/MoonLordHead",
    "wiki": "Terraria/MoonLordHead",
-   "order": 1110
+   "order": 1110,
+   "eicon": "Terraria-Eternity/MoonLordHead"
   },
   {
    "key": "Redemption AbandonedLaboratory2",
@@ -1350,6 +1369,105 @@
    "icon": null,
    "wiki": "CalamityMod/BossRush",
    "order": 1500
+  },
+  {
+   "key": "FargowiltasSouls TrojanSquirrel",
+   "name": "Trojan Squirrel",
+   "mod": "FargowiltasSouls",
+   "kind": "boss",
+   "icon": "FargowiltasSouls/TrojanSquirrel",
+   "wiki": "FargowiltasSouls/TrojanSquirrel",
+   "order": 1
+  },
+  {
+   "key": "FargowiltasSouls Escarghost",
+   "name": "Escarghost",
+   "mod": "FargowiltasSouls",
+   "kind": "miniboss",
+   "icon": "FargowiltasSouls/Escarghost",
+   "wiki": "FargowiltasSouls/Escarghost",
+   "order": 141
+  },
+  {
+   "key": "FargowiltasSouls Tyrantlion",
+   "name": "Tyrantlion",
+   "mod": "FargowiltasSouls",
+   "kind": "miniboss",
+   "icon": "FargowiltasSouls/Tyrantlion",
+   "wiki": "FargowiltasSouls/Tyrantlion",
+   "order": 142
+  },
+  {
+   "key": "FargowiltasSouls CursedCoffin",
+   "name": "Cursed Coffin",
+   "mod": "FargowiltasSouls",
+   "kind": "boss",
+   "icon": "FargowiltasSouls/CursedCoffin",
+   "wiki": "FargowiltasSouls/CursedCoffin",
+   "order": 181
+  },
+  {
+   "key": "FargowiltasSouls DragonSnatcher",
+   "name": "Dragon Snatcher",
+   "mod": "FargowiltasSouls",
+   "kind": "miniboss",
+   "icon": null,
+   "wiki": "FargowiltasSouls/DragonSnatcher",
+   "order": 221
+  },
+  {
+   "key": "FargowiltasSouls DeviBoss",
+   "name": "Deviantt",
+   "mod": "FargowiltasSouls",
+   "kind": "boss",
+   "icon": "FargowiltasSouls/DeviBoss",
+   "wiki": "FargowiltasSouls/DeviBoss",
+   "order": 401
+  },
+  {
+   "key": "FargowiltasSouls BanishedBaron",
+   "name": "Banished Baron",
+   "mod": "FargowiltasSouls",
+   "kind": "boss",
+   "icon": "FargowiltasSouls/BanishedBaron",
+   "wiki": "FargowiltasSouls/BanishedBaron",
+   "order": 591
+  },
+  {
+   "key": "FargowiltasSouls Lifelight",
+   "name": "Lifelight",
+   "mod": "FargowiltasSouls",
+   "kind": "boss",
+   "icon": "FargowiltasSouls/Lifelight",
+   "wiki": "FargowiltasSouls/Lifelight",
+   "order": 711
+  },
+  {
+   "key": "FargowiltasSouls CosmosChampion",
+   "name": "Eridanus, Champion of Cosmos",
+   "mod": "FargowiltasSouls",
+   "kind": "boss",
+   "icon": "FargowiltasSouls/CosmosChampion",
+   "wiki": "FargowiltasSouls/CosmosChampion",
+   "order": 1111
+  },
+  {
+   "key": "FargowiltasSouls AbomBoss",
+   "name": "Abominationn",
+   "mod": "FargowiltasSouls",
+   "kind": "boss",
+   "icon": "FargowiltasSouls/AbomBoss",
+   "wiki": "FargowiltasSouls/AbomBoss",
+   "order": 1112
+  },
+  {
+   "key": "FargowiltasSouls MutantBoss",
+   "name": "Mutant",
+   "mod": "FargowiltasSouls",
+   "kind": "boss",
+   "icon": "FargowiltasSouls/MutantBoss",
+   "wiki": "FargowiltasSouls/MutantBoss",
+   "order": 1113
   }
  ]
 }

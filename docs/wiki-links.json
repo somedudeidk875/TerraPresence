@@ -799,5 +799,26 @@
   },
   "ContinentOfJourney/Trial_Underworld": {
     "default": "https://terrariamods.wiki.gg/wiki/Homeward_Journey/Ordeals"
+  },
+  "FargowiltasSouls/Lifelight": {
+    "default": "https://fargosmods.wiki.gg/wiki/Lifelight"
+  },
+  "FargowiltasSouls/Escarghost": {
+    "default": "https://fargosmods.wiki.gg/wiki/Escarghost"
+  },
+  "FargowiltasSouls/Matthew": {
+    "default": "https://fargosmods.wiki.gg/wiki/Matthew"
+  },
+  "FargowiltasSouls/Tyrantlion": {
+    "default": "https://fargosmods.wiki.gg/wiki/Tyrantlion"
+  },
+  "FargowiltasSouls/NatureChampionHead": {
+    "default": "https://fargosmods.wiki.gg/wiki/Champion_of_Nature"
+  },
+  "FargowiltasSouls/MutantIllusion": {
+    "default": "https://fargosmods.wiki.gg/wiki/Mutant_(boss)"
+  },
+  "FargowiltasSouls/DragonSnatcher": {
+    "default": "https://fargosmods.wiki.gg/wiki/Dragon_Snatcher"
   }
 }
